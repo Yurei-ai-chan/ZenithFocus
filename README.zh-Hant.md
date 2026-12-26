@@ -6,7 +6,7 @@
 
 [English](README.md) · **繁體中文** · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[回報問題](https://github.com/Yurei-ai-chan/ZenithFocus/issues) · [下載](https://github.com/Yurei-ai-chan/ZenithFocus/releases) · [更新紀錄](CHANGELOG.md)
+[Steam 工作坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3863744083) · [回報問題](https://github.com/Yurei-ai-chan/ZenithFocus/issues) · [下載](https://github.com/Yurei-ai-chan/ZenithFocus/releases) · [更新紀錄](CHANGELOG.md)
 
 ## 快多少？
 
@@ -66,7 +66,7 @@ Zenith Focus 和 [Nitrate](https://steamcommunity.com/sharedfiles/filedetails/?i
 
 ## 安裝
 
-- **Steam 工作坊：** 訂閱 Zenith Focus，再到模組選單啟用。
+- **Steam 工作坊：** 訂閱 [Zenith Focus](https://steamcommunity.com/sharedfiles/filedetails/?id=3863744083)，再到模組選單啟用。Steam 會先審核新項目。如果頁面還看不到，請先用下面的下載。
 - **手動安裝：** 從 [Releases](https://github.com/Yurei-ai-chan/ZenithFocus/releases) 下載 `ZenithFocus.tmod`，放進 `Documents/My Games/Terraria/tModLoader/Mods`，再啟用。
 
 ## 指令

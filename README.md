@@ -6,7 +6,7 @@
 
 **English** · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-[Report a problem](https://github.com/Yurei-ai-chan/ZenithFocus/issues) · [Download](https://github.com/Yurei-ai-chan/ZenithFocus/releases) · [Change log](CHANGELOG.md)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863744083) · [Report a problem](https://github.com/Yurei-ai-chan/ZenithFocus/issues) · [Download](https://github.com/Yurei-ai-chan/ZenithFocus/releases) · [Change log](CHANGELOG.md)
 
 ## How much faster?
 
@@ -66,7 +66,7 @@ It was tested together with [Nitrate](https://steamcommunity.com/sharedfiles/fil
 
 ## Install
 
-- **Steam Workshop:** subscribe to Zenith Focus and enable it in the Mods menu.
+- **Steam Workshop:** subscribe to [Zenith Focus](https://steamcommunity.com/sharedfiles/filedetails/?id=3863744083) and enable it in the Mods menu. Steam checks new items first. If the page is not visible yet, use the download below.
 - **By hand:** download `ZenithFocus.tmod` from [Releases](https://github.com/Yurei-ai-chan/ZenithFocus/releases) into `Documents/My Games/Terraria/tModLoader/Mods`, then enable it.
 
 ## Commands

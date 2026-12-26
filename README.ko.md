@@ -6,7 +6,7 @@
 
 [English](README.md) · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-Hans.md) · [日本語](README.ja.md) · **한국어**
 
-[문제 신고](https://github.com/Yurei-ai-chan/ZenithFocus/issues) · [다운로드](https://github.com/Yurei-ai-chan/ZenithFocus/releases) · [변경 기록](CHANGELOG.md)
+[Steam 창작마당](https://steamcommunity.com/sharedfiles/filedetails/?id=3863744083) · [문제 신고](https://github.com/Yurei-ai-chan/ZenithFocus/issues) · [다운로드](https://github.com/Yurei-ai-chan/ZenithFocus/releases) · [변경 기록](CHANGELOG.md)
 
 ## 얼마나 빨라지나요?
 
@@ -66,7 +66,7 @@
 
 ## 설치
 
-- **스팀 창작마당:** Zenith Focus를 구독하고 모드 메뉴에서 활성화하세요.
+- **스팀 창작마당:** [Zenith Focus](https://steamcommunity.com/sharedfiles/filedetails/?id=3863744083)를 구독하고 모드 메뉴에서 활성화하세요. 새 항목은 Steam의 심사를 먼저 거칩니다. 페이지가 아직 보이지 않으면 아래 다운로드를 이용하세요.
 - **직접 설치:** [Releases](https://github.com/Yurei-ai-chan/ZenithFocus/releases)에서 `ZenithFocus.tmod`를 받아 `Documents/My Games/Terraria/tModLoader/Mods`에 넣고 활성화하세요.
 
 ## 명령어
