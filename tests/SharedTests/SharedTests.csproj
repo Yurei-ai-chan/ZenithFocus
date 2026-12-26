@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>SharedTests</RootNamespace>
+    <!-- Tests switch cultures on purpose. -->
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\src\Shared\**\*.cs" LinkBase="Shared" />
+    <Compile Include="..\..\src\ZenithFocusBench\BenchPhases.cs" Link="Bench\BenchPhases.cs" />
+    <Compile Include="..\..\src\ZenithFocusBench\LaunchInfo.cs" Link="Bench\LaunchInfo.cs" />
+    <Compile Include="..\..\src\ZenithFocusBench\SystemLoad.cs" Link="Bench\SystemLoad.cs" />
+    <Compile Include="..\..\src\ZenithFocusBench\GameWait.cs" Link="Bench\GameWait.cs" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+displayName = Zenith Focus Lab (experiments only)
+author = Yurei
+version = 0.1
+side = Client
+includeSource = false
+buildIgnore = *.csproj, *.user, bin\*, obj\*, .vs\*

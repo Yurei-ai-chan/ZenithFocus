@@ -1,0 +1,109 @@
+Commands: {
+	Usage: /stl set <旋鈕> <數值> | level <0-5> | scene <s0-s4> [數量] | bosses [模組] | boss <模組/名稱> [血量% | 起始-結束 秒數] | hp <血量%> | farm <fight|pile|loot> | spot <地點> | subworld <模組/名稱|exit> | weapon <模組/名稱> [彈藥] [按住更新數] | weapon off | equip <模組/名稱>… | equip clear | loadout <名稱> [alt] | difficulty <expert|revengeance|death|infernum> | events <on|off> [彈幕 粒子 NPC] | time <noon|night> | gamemode <0-3> | call <模組> <參數> | reframe | clear | status
+	Description: 測試用的人造負擔，只能在 STBench 世界使用。
+	KnobList: "旋鈕：{0}"
+	Set: "{0} = {1}"
+	SetClamped: "{0} = {1}（已達上限）"
+	GlobalsOff: 全域掛鉤沒有註冊，這個旋鈕沒有作用。請在模組設定開啟後重新載入。
+	Started: "已開始：{0}"
+	Cleared: 已清除，世界狀態已還原。
+	PlainIdle: "s0：這裡不是測試世界，沒有改動任何東西，站著就好。"
+	DenyNoWorld: 請先進入世界。
+	DenyMultiplayer: 只支援單人。
+	DenyName: "已拒絕：世界名稱和角色名稱都要以 {0} 開頭。"
+	DenySeed: "已拒絕：這種世界種子會讓敵怪額外生成東西。"
+	DenyEvent: "已拒絕：有事件或 Boss 進行中，請等它結束。"
+	NoBosses: 找不到 Boss。
+	BossUnknown: "沒有這個 NPC：{0}。用 /stl bosses 查名稱。"
+	BossFailed: "叫不出 {0}，會再試。"
+	BossGaveUp: "Boss 場景已停止：{0} 連續 {1} 次在 20 秒內消失。請確認它需要的時間、地點和難度。"
+	Reframe: 所有區塊都標成還沒處理，下次看到時會重算，等於重新進入世界
+	TimeNoon: 時間固定在正午
+	TimeNight: 時間固定在午夜
+	GameMode0: 經典
+	GameMode1: 專家
+	GameMode2: 大師
+	GameMode3: 旅途
+	GameModeSet: "難度：{0}。會存進這個世界；已經在場的 NPC 不會改變。"
+	GameModeMismatch: 已拒絕：旅途模式的世界和角色必須成對。
+	ModMissing: "沒有載入這個模組：{0}"
+	CallResult: "{0} 回傳：{1}"
+	CallFailed: "呼叫失敗：{0}：{1}"
+	StatusWorld: "{0}；難度 {1}"
+	StatusBoss: "Boss {0}：血量 {1}/{2}，鎖定 {3}%，重叫 {4} 次"
+	StatusBossGone: "Boss {0}：不在場，等待重叫（已重叫 {1} 次）"
+	StatusActive: "執行中：{0}"
+	StatusIdle: 這裡可以使用，目前沒有負擔。
+	StatusLoadTime: "On 掛鉤 {0} 個（用 STL_HOOKS 或模組設定調整，需重新載入）；全域類別已註冊 {1}+{1} 個，各有 {2} 個在工作（其餘仍有空呼叫成本）"
+	StatusChecks: "每更新命中檢查：推算 {0}；可被打中的 NPC {1}、彈幕更新 {2} 次"
+	Failed: "失敗：{0}"
+	EmpressDay: "注意：現在固定在正午，光之女皇白天會狂暴。請先用 /stl time night，再重新叫一次。"
+	NoBossRun: "目前沒有用 /stl boss 叫出的 Boss。"
+	ItemUnknown: "找不到 {0}。"
+	ItemUnfit: "{0} 不能用在這裡。"
+	AmmoUnfit: "{0} 不是 {1} 的彈藥，改用預設彈藥。"
+	NoWeaponNamed: "沒有指定武器。"
+	WornTwice: "{0} 已經裝備了。"
+	NoFreeSlot: "飾品欄已滿，沒裝 {0}。"
+	NotAllowed: "{0} 不能和現在的裝備一起用。"
+	WeaponOff: "已停止使用武器。"
+	Undressed: "已清空防具和飾品。"
+	LoadoutUnknown: "可用的裝備組：{0}（後面加 alt 用備用武器）"
+	DifficultySet: "難度已切換到 {0}。讀回：{1}"
+	DifficultyWrong: "難度沒有切換到 {0}。讀回：{1}"
+	DifficultyNoMod: "沒有載入 {0}，不能切換到 {1}，沒有改動。目前：{2}"
+	DifficultyBoss: "Boss 已經在場，要重新叫一次才會用新難度。"
+	EventsOn: "事件紀錄已開啟，門檻：彈幕 {0}、粒子 {1}、NPC {2}。場景進行中才記錄。"
+	EventsOff: "事件紀錄已關閉。"
+	EventsNoFolder: "沒有設定 STB_CONTROL，沒有地方可以寫。"
+	EventsWritten: "事件紀錄已寫出：事件 {0} 筆、每次更新計數 {1} 筆，放不下的事件 {2} 筆{3}"
+	EventsFull: "（計數已滿 5 分鐘，之後的沒有記）"
+	EventsNotWritten: "事件紀錄寫不出去：{0}"
+	StatusEvents: "事件紀錄：事件 {0} 筆、計數 {1}/{2} 筆；粒子清單有抓到：{3}；沒抓到：{4}（Infernum 沒有自己的清單，算在 Calamity 裡）"
+	StatusRamp: "，正在從 {0}% 走到 {1}%（{2}/{3} 秒）"
+	StatusBossDying: "Boss {0}：血量 {1}/{2}，已解除鎖血，照正常流程死亡"
+	StatusBossDead: "Boss {0}：已死亡，不再重叫"
+	StatusWeapon: "武器 {0}，彈藥 {1}，每秒使用 {2} 次（60 次更新算一秒）"
+	StatusNoWeapon: "沒有使用武器"
+	Moved: "已移動到 {0}"
+	SubworldEntered: "正在進入子世界 {0}"
+	SubworldLeft: 正在離開子世界
+	SubworldNot: 現在不在子世界裡。
+	SubworldNone: "不能進入子世界 {0}。"
+	StatusSpot: "地點 {0}（{1}, {2}）；環境 {3}"
+	SpotNone: "這個世界沒有地點 {0}。可用：{1}"
+	StatusFarm: "血月農場 {0}：敵人 {1}、地上物品 {2}、血月 {3}、困難模式 {4}；{5}"
+	FarmNoMod: "找不到 LuiAFK 的 Ultimate Battler，或它的開關和預期不同。"
+	StatusWorn: "裝備：{0}"
+	StatusProjectiles: "玩家的彈幕：模擬 {0}、真實武器 {1}（其中隨從和哨兵 {2}）；隨從欄 {3}/{4}"
+}
+
+Configs: {
+	LoadConfig: {
+		DisplayName: 負重設定
+
+		HookCount: {
+			Label: On 掛鉤數
+			Tooltip: 在遊戲的熱路徑上加裝只轉呼叫的掛鉤。環境變數 STL_HOOKS 會蓋過這個值。
+		}
+
+		RegisterGlobals: {
+			Label: 註冊全域類別
+			Tooltip: 關閉後完全不註冊那 16 個 GlobalNPC 和 16 個 GlobalProjectile。環境變數 STL_GLOBALS 會蓋過這個值。
+		}
+	}
+}
+
+NPCs: {
+	Hunter.DisplayName: 負重獵手
+	Caster.DisplayName: 負重法師
+	Orbiter.DisplayName: 負重衛星
+	LifeTarget.DisplayName: 負重標靶
+}
+
+Projectiles: {
+	RingBullet.DisplayName: 負重環形彈
+	HomingBolt.DisplayName: 負重追蹤彈
+	TrailBlade.DisplayName: 負重拖尾刃
+	GlowOrb.DisplayName: 負重光球
+}

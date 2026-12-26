@@ -1,0 +1,93 @@
+[h1]Zenith Focus[/h1]
+[b]Smoother boss fights. Public beta, single player.[/b]
+Zenith Focus removes work that nobody sees or needs from Terraria, Calamity and its biggest addons, so heavy fights keep more frames.
+
+Laptop, 70 mods, off and on: Devourer of Gods 39.5 → 58.1 FPS, Supreme Calamitas 50.4 → 65.9 FPS.
+
+[list]
+[*]18 features keep the result exactly as it was.
+[*]2 look slightly different: hidden extra player drawings are left out.
+[*]1 changes the result: in a boss fight, plants and biome spread wait and catch up afterwards ("Fight-first mode").
+[*]Every feature can be turned off in the mod settings. [b]/zenithfocus status[/b] shows what is running.
+[/list]
+[b]Required:[/b] no other mod.
+[b]Supported:[/b] Calamity, Infernum, Wrath of the Gods, Hunt of the Old God, Call of Void, Calamity Overhaul, Catalyst, Vanilla Calamity Mod Music, Calamity Touhou Music. Works next to Nitrate and High FPS Support. Without Calamity the gain is small.
+When one of them updates, the affected feature turns itself off until Zenith Focus is updated.
+
+Beta: please back up your worlds and characters. It does nothing in multiplayer.
+[b]Problems and ideas:[/b] [url=https://github.com/Yurei-ai-chan/ZenithFocus/issues]GitHub Issues[/url] · [url=https://github.com/Yurei-ai-chan/ZenithFocus]Source code (MIT)[/url]
+
+[h2]繁體中文 · Zenith Focus[/h2]
+[b]Boss 戰更順暢。公開測試版，單人模式。[/b]
+省掉 Terraria、Calamity（災厄）和它最大的幾個附加模組裡沒人看得到或需要的工作，讓激烈的戰鬥保住更多幀數。
+
+筆電、70 個模組，關閉 → 開啟：神明吞噬者 39.5 → 58.1 FPS，至尊災厄 50.4 → 65.9 FPS。
+
+[list]
+[*]18 項功能：結果和原本完全相同。
+[*]2 項畫面略有不同：不畫看不見的額外玩家。
+[*]1 項會改變結果：打 Boss 時，植物和生態蔓延先停，打完再補（戰鬥優先模式）。
+[*]每項都能在模組設定裡關閉。[b]/zenithfocus status[/b] 顯示執行中的功能。
+[/list]
+[b]必要模組：[/b]無。
+[b]支援：[/b]Calamity、Infernum、Wrath of the Gods、Hunt of the Old God、Call of Void、Calamity Overhaul、Catalyst、Vanilla Calamity Mod Music、Calamity Touhou Music。可和 Nitrate、High FPS Support 一起用。沒有 Calamity 時提升很小。
+其中有模組更新時，受影響的功能會自動關閉，直到 Zenith Focus 更新。
+
+測試版：請備份世界。多人連線時沒有作用。
+[b]問題和建議：[/b][url=https://github.com/Yurei-ai-chan/ZenithFocus/issues]GitHub Issues[/url] · [url=https://github.com/Yurei-ai-chan/ZenithFocus]原始碼（MIT）[/url]
+
+[h2]简体中文 · Zenith Focus[/h2]
+[b]Boss 战更流畅。公开测试版，单人模式。[/b]
+省掉 Terraria、Calamity（灾厄）和它最大的几个附属模组里没人看得到或需要的工作，让激烈的战斗保住更多帧数。
+
+笔记本、70 个模组，关闭 → 开启：神明吞噬者 39.5 → 58.1 FPS，至尊灾厄 50.4 → 65.9 FPS。
+
+[list]
+[*]18 项功能：结果和原本完全相同。
+[*]2 项画面略有不同：不画看不见的额外玩家。
+[*]1 项会改变结果：打 Boss 时，植物和群落蔓延先停，打完再补（战斗优先模式）。
+[*]每项都能在模组设置里关闭。[b]/zenithfocus status[/b] 显示运行中的功能。
+[/list]
+[b]必需模组：[/b]无。
+[b]支持：[/b]Calamity、Infernum、Wrath of the Gods、Hunt of the Old God、Call of Void、Calamity Overhaul、Catalyst、Vanilla Calamity Mod Music、Calamity Touhou Music。可和 Nitrate、High FPS Support 一起用。没有 Calamity 时提升很小。
+其中有模组更新时，受影响的功能会自动关闭，直到 Zenith Focus 更新。
+
+测试版：请备份世界。多人模式下没有作用。
+[b]问题和建议：[/b][url=https://github.com/Yurei-ai-chan/ZenithFocus/issues]GitHub Issues[/url] · [url=https://github.com/Yurei-ai-chan/ZenithFocus]源代码（MIT）[/url]
+
+[h2]日本語[/h2]
+[b]ボス戦を滑らかに。公開ベータ、シングルプレイ用。[/b]
+Terraria、Calamityと大型アドオンの見えない処理や無駄を省き、激戦のFPS低下を抑えます。
+
+ノートPC、MOD 70個、オフ→オン: Devourer of Gods 39.5 → 58.1 FPS, Supreme Calamitas 50.4 → 65.9 FPS
+[list]
+[*]18機能: 結果は同じ
+[*]2機能: 見えない余分なプレイヤー描画を省き、見た目が少し変化
+[*]1機能: 結果が変化。ボス戦中は植物とバイオーム侵食を止め、後で取り戻す(戦闘優先モード)
+[*]全機能を設定でオフ可能。[b]/zenithfocus status[/b]で動作確認
+[/list]
+[b]必須MOD:[/b] なし
+[b]対応:[/b] Calamity, Infernum, Wrath of the Gods, Hunt of the Old God, Call of Void, Calamity Overhaul, Catalyst, Vanilla Calamity Mod Music, Calamity Touhou Music (Nitrate, High FPS Supportと併用可)
+Calamityなしでは効果は小さいです。対応MODの更新時、該当機能は本MODの更新まで自動停止します。
+
+ベータ版です。ワールドはバックアップしてください。マルチプレイでは無効です。
+[b]問題・要望:[/b] [url=https://github.com/Yurei-ai-chan/ZenithFocus/issues]GitHub[/url] · [url=https://github.com/Yurei-ai-chan/ZenithFocus]ソース(MIT)[/url]
+
+[h2]한국어[/h2]
+[b]더 부드러운 보스전. 공개 베타, 싱글플레이.[/b]
+Zenith Focus는 테라리아, Calamity와 대형 애드온에서 안 보이고 불필요한 작업을 없애 무거운 전투의 프레임을 지킵니다.
+
+노트북, 모드 70개, 끔/켬: Devourer of Gods 39.5 → 58.1 FPS, Supreme Calamitas 50.4 → 65.9 FPS.
+
+[list]
+[*]기능 18개: 결과가 그대로
+[*]2개: 겉모습이 조금 다름(숨은 플레이어 그리기 생략)
+[*]1개: 결과가 달라짐. 보스전 중 멈춘 식물·바이옴 확산은 나중에 따라잡음("전투 우선 모드")
+[*]모든 기능은 모드 설정에서 끌 수 있음. 상태: [b]/zenithfocus status[/b]
+[/list]
+[b]필수 모드:[/b] 없음
+[b]지원:[/b] Calamity, Infernum, Wrath of the Gods, Hunt of the Old God, Call of Void, Calamity Overhaul, Catalyst, Vanilla Calamity Mod Music, Calamity Touhou Music. Nitrate, High FPS Support와 병용 가능. Calamity 없이는 효과가 작음.
+지원 모드가 업데이트되면 해당 기능은 Zenith Focus 업데이트 전까지 꺼짐.
+
+베타이니 월드를 백업하세요. 멀티플레이에선 작동하지 않습니다.
+[b]문제/제안:[/b] [url=https://github.com/Yurei-ai-chan/ZenithFocus/issues]GitHub Issues[/url] · [url=https://github.com/Yurei-ai-chan/ZenithFocus]소스(MIT)[/url]

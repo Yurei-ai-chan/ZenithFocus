@@ -1,0 +1,10 @@
+bin/
+obj/
+__pycache__/
+.vs/
+*.user
+local.props
+
+# packages and test profiles
+/dist/
+/.dev-save/

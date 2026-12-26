@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Optimize>true</Optimize>
+    <!-- "dotnet run" passes this on, so no local path ends up in a file. -->
+    <RunArguments>"$(TModLoaderDir)"</RunArguments>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Compiled against FakeGame.cs. The mod build compiles it against the real game. -->
+    <Compile Include="..\..\src\ZenithFocus\Sections\*.cs" LinkBase="Sections" />
+    <Compile Include="..\..\src\ZenithFocus\Guard\IlFingerprint.cs" LinkBase="Guard" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Not the game: it is only loaded at run time, from the folder in the first argument. -->
+    <Reference Include="$(TModLoaderDir)\Libraries\mono.cecil\*\lib\netstandard2.0\Mono.Cecil.dll" />
+    <Reference Include="$(TModLoaderDir)\Libraries\monomod.*\*\lib\net8.0\*.dll" />
+  </ItemGroup>
+</Project>

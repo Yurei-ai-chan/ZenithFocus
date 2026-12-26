@@ -1,0 +1,17 @@
+量測用模組：錄下每一幀的時間花在哪，停止後寫出 CSV、JSON 與繁體中文摘要。
+只量測，不改動世界、角色或任何遊戲設定，也不會自動上傳任何資料。
+
+使用方式：
+- 按 F6（可在按鍵設定的「開始／停止錄製」改），或聊天指令 /stb start [標籤]、/stb stop、/stb status。
+- 結果放在 tModLoader 使用者資料夾的 ZenithFocusBench 資料夾。
+- 「詳細取樣」預設關閉，開啟後要重新載入模組；它本身有負擔，結果不可以和一般錄製互相比較。
+
+---
+
+A measurement mod: records where each frame's time goes and writes CSV, JSON and a summary when you stop.
+It only measures. It never changes your world, character or settings, and never uploads anything.
+
+How to use:
+- F6 (change it with the "Start/stop recording" key binding), or the chat commands /stb start [label], /stb stop and /stb status.
+- Results are written to the ZenithFocusBench folder inside the tModLoader user folder.
+- "Detailed sampling" is off by default and needs a mod reload. It has a cost of its own, so never compare its results with normal recordings.

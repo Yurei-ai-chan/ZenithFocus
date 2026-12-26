@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ZenithFocusLab</AssemblyName>
+    <RootNamespace>ZenithFocusLab</RootNamespace>
+    <!-- Published mods are optimized builds; a Debug build would make our own code slower than theirs. -->
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\ZenithFocus\HookMoment.cs" LinkBase="ZenithFocus" />
+  </ItemGroup>
+  <Import Project="$(TModLoaderDir)\tMLMod.targets" />
+</Project>

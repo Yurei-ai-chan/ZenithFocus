@@ -1,0 +1,42 @@
+Configs: {
+	BenchConfig: {
+		DisplayName: Zenith Focus Bench 量測工具
+
+		DetailedSampling: {
+			Label: 詳細取樣
+			Tooltip:
+				'''
+				另外把彈幕和 NPC 的 AI 時間拆成細項，並列出哪一種 NPC 和彈幕最花時間。
+				這個模式沒在錄製時也有負擔，用完請關掉。
+				錄到的結果不可以和一般錄製互相比較。需要重新載入模組。
+				'''
+		}
+	}
+}
+
+Keybinds.ToggleRecording.DisplayName: 開始／停止錄製
+
+Messages: {
+	CommandDescription: 錄下每一幀的時間花在哪
+	Usage: 用法：/stb start [標籤] [420u]、/stb stop、/stb status。420u 表示錄滿 420 次更新就停
+	Started: 開始錄製，滿 10 分鐘會自動停止。
+	StartedForUpdates: 開始錄製，世界更新 {0} 次後會自動停止。
+	Stopping: 已停止錄製，正在寫檔。
+	Written: 檔案已寫到 tModLoader 資料夾裡的 ZenithFocusBench/{0}
+	WriteFailed: 檔案寫入失敗：{0}
+	AlreadyRecording: 已經在錄製了。
+	NotRecording: 目前沒有在錄製。
+	StillWriting: 上一次的錄製還在寫檔，請稍後再試。
+	NotInWorld: 請先進入世界。
+	NothingRecorded: 沒有錄到任何內容，所以沒有寫檔。
+	NotInstalled: 量測點沒有裝好，無法錄製。原因請看日誌。
+	StateIdle: 目前沒有在錄製。
+	StateArmed: 即將開始錄製。
+	StateRecording: 錄製中。
+	StateWriting: 正在寫檔。
+	RecordingFor: 已錄製 {0} 秒，共 {1} 幀。
+	HookCount: 量測點已裝上 {0} 個，共 {1} 個。
+	DetailOn: 詳細取樣已開啟，結果不可以和一般錄製比較。
+	DetailOff: 詳細取樣已關閉。
+	LastRecording: 上一次的錄製：ZenithFocusBench/{0}
+}

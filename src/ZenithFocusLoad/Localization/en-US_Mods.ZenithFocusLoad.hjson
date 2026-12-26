@@ -1,0 +1,109 @@
+Commands: {
+	Usage: /stl set <knob> <number> | level <0-5> | scene <s0-s4> [amount] | bosses [mod] | boss <mod/name> [life% | from-to seconds] | hp <life%> | farm <fight|pile|loot> | spot <place> | subworld <mod/name|exit> | weapon <mod/name> [ammo] [hold updates] | weapon off | equip <mod/name>... | equip clear | loadout <name> [alt] | difficulty <expert|revengeance|death|infernum> | events <on|off> [projectiles dust npcs] | time <noon|night> | gamemode <0-3> | call <mod> <args> | reframe | clear | status
+	Description: Synthetic load for testing. Only works in STBench worlds.
+	KnobList: "Knobs: {0}"
+	Set: "{0} = {1}"
+	SetClamped: "{0} = {1} (limited)"
+	GlobalsOff: Load globals are not registered, so this knob does nothing. Change it in the mod config and reload.
+	Started: "Started: {0}"
+	Cleared: Cleared. World state restored.
+	PlainIdle: "s0: not a test world, so nothing was changed. Just stand still."
+	DenyNoWorld: Enter a world first.
+	DenyMultiplayer: Single player only.
+	DenyName: "Refused: both the world name and the character name must start with {0}."
+	DenySeed: "Refused: this world seed makes enemies spawn extra things."
+	DenyEvent: "Refused: an event or boss is active. Wait until it ends."
+	NoBosses: No boss found.
+	BossUnknown: "No such NPC: {0}. Use /stl bosses to list them."
+	BossFailed: "Could not spawn {0}. Trying again."
+	BossGaveUp: "Boss stopped: {0} left {1} times in a row within 20 seconds. Check the time, place and difficulty it needs."
+	Reframe: Every section will be framed again when it is seen, as after entering the world again
+	TimeNoon: Time fixed at noon
+	TimeNight: Time fixed at midnight
+	GameMode0: Classic
+	GameMode1: Expert
+	GameMode2: Master
+	GameMode3: Journey
+	GameModeSet: "Difficulty: {0}. Saved with this world; NPCs already here keep their old stats."
+	GameModeMismatch: "Refused: Journey worlds and Journey characters only work together."
+	ModMissing: "Mod not loaded: {0}"
+	CallResult: "{0} returned: {1}"
+	CallFailed: "Call failed: {0}: {1}"
+	StatusWorld: "{0}; difficulty {1}"
+	StatusBoss: "Boss {0}: life {1}/{2}, held at {3}%, called again {4} times"
+	StatusBossGone: "Boss {0}: gone, waiting to call it again ({1} times so far)"
+	StatusActive: "Running: {0}"
+	StatusIdle: Allowed here, nothing running.
+	StatusLoadTime: "On hooks {0} (STL_HOOKS or config, needs reload); globals registered {1}+{1}, working {2} each (the rest still cost an empty call)"
+	StatusChecks: "Hit checks per update: estimated {0}; hittable NPCs {1}, projectile updates {2}"
+	Failed: "Failed: {0}"
+	EmpressDay: "Note: time is fixed at noon and the Empress of Light is enraged by day. Use /stl time night, then call her again."
+	NoBossRun: "No boss was called with /stl boss."
+	ItemUnknown: "{0} not found."
+	ItemUnfit: "{0} cannot be used here."
+	AmmoUnfit: "{0} is not ammo for {1}, using the default."
+	NoWeaponNamed: "No weapon named."
+	WornTwice: "{0} is already worn."
+	NoFreeSlot: "No free accessory slot for {0}."
+	NotAllowed: "{0} cannot be worn with the current items."
+	WeaponOff: "Weapon use stopped."
+	Undressed: "Armor and accessories removed."
+	LoadoutUnknown: "Available sets: {0} (add alt for the spare weapon)"
+	DifficultySet: "Difficulty set to {0}. Read back: {1}"
+	DifficultyWrong: "Difficulty did not change to {0}. Read back: {1}"
+	DifficultyNoMod: "{0} is not loaded, so {1} is not available. Nothing changed. Now: {2}"
+	DifficultyBoss: "A boss is already here. Call it again to use the new difficulty."
+	EventsOn: "Event log on. Limits: projectiles {0}, dust {1}, NPCs {2}. Records only while a scene runs."
+	EventsOff: "Event log off."
+	EventsNoFolder: "STB_CONTROL is not set, so there is nowhere to write."
+	EventsWritten: "Event log written: {0} events, {1} count rows, {2} events did not fit{3}"
+	EventsFull: " (counts stopped at the 5 minute limit)"
+	EventsNotWritten: "Could not write the event log: {0}"
+	StatusEvents: "Event log: {0} events, {1}/{2} count rows; particle lists found: {3}; not found: {4} (Infernum has none of its own and uses the one of Calamity)"
+	StatusRamp: ", going from {0}% to {1}% ({2}/{3} s)"
+	StatusBossDying: "Boss {0}: life {1}/{2}, no longer held, dying its normal death"
+	StatusBossDead: "Boss {0}: dead, will not be called again"
+	StatusWeapon: "Weapon {0}, ammo {1}, {2} uses per second (60 updates)"
+	StatusNoWeapon: "No weapon in use"
+	Moved: "Moved to {0}"
+	SubworldEntered: "Entering the subworld {0}"
+	SubworldLeft: Leaving the subworld
+	SubworldNot: Not in a subworld now.
+	SubworldNone: "Cannot enter the subworld {0}."
+	StatusSpot: "Place {0} ({1}, {2}); surroundings {3}"
+	SpotNone: "This world has no place {0}. Known: {1}"
+	StatusFarm: "Blood moon farm {0}: enemies {1}, items on the ground {2}, blood moon {3}, hardmode {4}; {5}"
+	FarmNoMod: "Ultimate Battler of LuiAFK is missing, or its switch looks different than expected."
+	StatusWorn: "Worn: {0}"
+	StatusProjectiles: "Player projectiles: synthetic {0}, real weapon {1} (minions and sentries {2}); minion slots {3}/{4}"
+}
+
+Configs: {
+	LoadConfig: {
+		DisplayName: Load Settings
+
+		HookCount: {
+			Label: On hooks
+			Tooltip: Pass-through hooks on hot game methods. The STL_HOOKS environment variable overrides this.
+		}
+
+		RegisterGlobals: {
+			Label: Register load globals
+			Tooltip: Off removes the 16 GlobalNPC and 16 GlobalProjectile completely. The STL_GLOBALS environment variable overrides this.
+		}
+	}
+}
+
+NPCs: {
+	Hunter.DisplayName: Load Hunter
+	Caster.DisplayName: Load Caster
+	Orbiter.DisplayName: Load Orbiter
+	LifeTarget.DisplayName: Load Target
+}
+
+Projectiles: {
+	RingBullet.DisplayName: Load Ring Bullet
+	HomingBolt.DisplayName: Load Homing Bolt
+	TrailBlade.DisplayName: Load Trail Blade
+	GlowOrb.DisplayName: Load Glow Orb
+}

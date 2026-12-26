@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Optimize>true</Optimize>
+    <!-- "dotnet run" passes this on, so no local path ends up in a file. -->
+    <RunArguments>"$(TModLoaderDir)"</RunArguments>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\src\ZenithFocus\Guard\*.cs" LinkBase="Guard" />
+    <Compile Include="..\..\src\ZenithFocus\Adapters\*\*.cs" LinkBase="Adapters" />
+    <Compile Include="..\..\src\ZenithFocus\Sections\*.cs" LinkBase="Sections" />
+    <Compile Include="..\..\src\ZenithFocus\HookMoment.cs" LinkBase="Guard" />
+    <Compile Include="..\..\src\ZenithFocusLab\Checkpoint*.cs;..\..\src\ZenithFocusLab\GameState.cs;..\..\src\ZenithFocusLab\PixelJudge.cs" LinkBase="Lab" />
+    <Compile Include="..\..\src\ZenithFocusLab\ArenaMath.cs;..\..\src\ZenithFocusLab\PatchSwitch.cs;..\..\src\ZenithFocusLab\Counterexample.cs;..\..\src\ZenithFocusLab\ThreadCount.cs" LinkBase="Lab" />
+    <Compile Include="..\..\src\ZenithFocusLab\MethodNames.cs;..\..\src\ZenithFocusLab\MethodTimer.cs;..\..\src\ZenithFocusLab\TimeRun.cs" LinkBase="Lab" />
+    <Compile Include="..\GuardTests\InstalledMods.cs" />
+    <Compile Include="..\..\src\ZenithFocusLab\MethodRun.cs;..\..\src\ZenithFocusLab\TypeRun.cs;..\..\src\ZenithFocusLab\TypeTimer.cs;..\..\src\ZenithFocusLab\GlobalWalk.cs;..\..\src\ZenithFocusLab\WalkRun.cs;..\..\src\ZenithFocusLab\HookTimer.cs;..\..\src\ZenithFocusLab\HookRun.cs;..\..\src\ZenithFocusLab\LayerRun.cs;..\..\src\ZenithFocusLab\SceneRun.cs;..\..\src\ZenithFocusLab\SceneTimer.cs;..\..\src\ZenithFocusLab\LayerTimer.cs" LinkBase="Lab" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(TModLoaderDir)\Libraries\mono.cecil\*\lib\netstandard2.0\Mono.Cecil.dll" />
+    <Reference Include="$(TModLoaderDir)\Libraries\monomod.*\*\lib\net8.0\*.dll" />
+    <!-- Game assemblies are never copied; RealGame loads them from the install folder. -->
+    <Reference Include="$(TModLoaderDir)\tModLoader.dll" Private="false" />
+    <Reference Include="$(TModLoaderDir)\Libraries\FNA\*\FNA.dll" Private="false" />
+    <Reference Include="$(TModLoaderDir)\Libraries\ReLogic\*\ReLogic.dll" Private="false" />
+    <Reference Include="$(TModLoaderDir)\Libraries\TerrariaHooks\*\TerrariaHooks.dll" Private="false" />
+  </ItemGroup>
+</Project>

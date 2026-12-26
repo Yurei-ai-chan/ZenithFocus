@@ -1,0 +1,15 @@
+<Project>
+  <!-- tModLoader install folder: set the TModLoaderDir environment variable, or create local.props (not shared) with a TModLoaderDir property. -->
+  <Import Project="$(MSBuildThisFileDirectory)local.props" Condition="Exists('$(MSBuildThisFileDirectory)local.props')" />
+  <PropertyGroup>
+    <TModLoaderDir Condition="'$(TModLoaderDir)' == '' And Exists('C:\Program Files (x86)\Steam\steamapps\common\tModLoader\tMLMod.targets')">C:\Program Files (x86)\Steam\steamapps\common\tModLoader</TModLoaderDir>
+    <RepoRoot>$(MSBuildThisFileDirectory)</RepoRoot>
+    <!-- Mod packaging writes here, never to the player's own save folder. -->
+    <DevSaveDir>$(MSBuildThisFileDirectory).dev-save</DevSaveDir>
+    <ExtraBuildModFlags>-tmlsavedirectory "$(DevSaveDir)"</ExtraBuildModFlags>
+    <Nullable>disable</Nullable>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+    <Authors>Yurei</Authors>
+  </PropertyGroup>
+</Project>

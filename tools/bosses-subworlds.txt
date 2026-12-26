@@ -1,0 +1,13 @@
+# Bosses that are fought in a subworld of their mod. A line with ! changes the world for the lines after it. Needs STB_WORLD=pack.
+CalamityOverhaul/SeaShrimpBoss@ocean
+!subworld NoxusBoss/EternalGardenNew
+NoxusBoss/NamelessDeityBoss
+!subworld exit
+!subworld InfernumMode/LostColosseum campfire
+InfernumMode/BereftVassal@campfire
+!subworld exit
+!subworld CalamityOverhaul/Dungeonworld
+CalamityOverhaul/DeepGaolWraith@room:GaolBossRoom
+CalamityOverhaul/FoundryOverseer@room:ProofingHall
+CalamityOverhaul/Undrowned@room:FloodGallery
+!subworld exit

@@ -1,0 +1,316 @@
+Configs: {
+	ZenithFocusConfig: {
+		DisplayName: Zenith Focus 設定
+
+		Enabled: {
+			Label: 啟用 Zenith Focus
+			Tooltip:
+				'''
+				總開關。關閉後所有補丁都改走遊戲原本的程式碼。
+				載入時已開啟的補丁，可以隨時關閉再開啟。
+				'''
+		}
+
+		NullProbeEnabled: {
+			Label: 假補丁（測試用）
+			Tooltip:
+				'''
+				不改變任何遊戲行為，也不會變快，只用來測試防護層和量測掛鉤的負擔。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		HitFilterEnabled: {
+			Label: 命中過濾
+			Tooltip:
+				'''
+				先檢查彈幕有沒有碰到 NPC，碰到了才去問其他模組「能不能打中」。只在單人模式使用。
+				有些模組會在回答時順便做別的事。載入時會先找出來，照遊戲原本的方式處理，但仍可能有漏掉的。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		HitJumpEnabled: {
+			Label: 命中過濾：直接跳到下一個 NPC
+			Tooltip:
+				'''
+				彈幕沒有碰到的 NPC 整段跳過，不再一個一個檢查。只在命中過濾執行時有作用。只在單人模式使用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		SectionSpreadEnabled: {
+			Label: 地形分批處理
+			Tooltip:
+				'''
+				走進新的地方時，遊戲會一次重算整塊地形的外觀，畫面因此卡一下。開啟後會在看到之前分成小段先做完。只在單人模式使用。
+				移動太快、來不及做完時，仍然會卡一下。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		IdleOutlineEnabled: {
+			Label: 略過看不見的圖磚描邊
+			Tooltip:
+				'''
+				古澤瑪模組（Calamity: Hunt of the Old God）每一幀都會為一招 Boss 攻擊準備圖磚描邊，看不見時也一樣。開啟後，看不見時就不準備。只在單人模式使用。
+				沒有安裝那個模組時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		ArenaCullEnabled: {
+			Label: 略過畫面外的競技場粒子
+			Tooltip:
+				'''
+				至尊災厄的競技場邊界由幾千顆粒子組成，大多在畫面外。開啟後只處理看得見的。只在單人模式使用。
+				沒有安裝 Calamity 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		ShadowScanEnabled: {
+			Label: 縮短影子彈幕的搜尋
+			Tooltip:
+				'''
+				煉獄模組（Infernum）每一幀都會兩次翻遍所有模組附加在每顆彈幕上的資料，只為了找到自己的那一份。開啟後直接找到那一份。只在單人模式使用。
+				沒有安裝 Infernum 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		MusicScanEnabled: {
+			Label: 縮短 Boss 音樂的搜尋
+			Tooltip:
+				'''
+				Calamity 的每一首 Boss 音樂，每次更新都會拿所有 NPC 來比對，而且每比一個就重問一次「要找的是誰」。開啟後只問一次。只在單人模式使用。
+				沒有安裝 Calamity 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		LumenylScanEnabled: {
+			Label: 縮短流明晶的搜尋
+			Tooltip:
+				'''
+				煉獄模組（Infernum）每次更新都會檢查玩家周圍 32,000 格圖磚，尋找只長在深淵的流明晶。開啟後會先快速看一遍有沒有，沒有就不逐格檢查。只在單人模式使用。
+				沒有安裝 Infernum 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		GoozmaCheckEnabled: {
+			Label: 先看敵人種類，再找古澤瑪和 Astrageldon
+			Tooltip:
+				'''
+				古澤瑪模組（Calamity: Hunt of the Old God）每次更新都會為每個敵人找一遍這兩個 Boss，找完才看這個敵人是不是要處理的那一個。開啟後先看種類。只在單人模式使用。
+				沒有安裝那個模組和 Catalyst 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		OldDukeCheckEnabled: {
+			Label: 先看敵人種類，再問 Infernum
+			Tooltip:
+				'''
+				NoxusBoss 每次更新都會為每個敵人問 Infernum「你開著嗎」，問完才看這個敵人是不是硫海遺爵。開啟後先看種類。只在單人模式使用。
+				沒有安裝 NoxusBoss 和 Infernum 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		BossNumbersEnabled: {
+			Label: Boss 編號只查一次
+			Tooltip:
+				'''
+				Calamity 每次更新都會為每個敵人重查約 55 個 Boss 的編號，但編號在遊戲中不會改變。開啟後只查一次。只在單人模式使用。
+				沒有安裝 Calamity 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		MapIconsEnabled: {
+			Label: 神明吞噬者的地圖圖示只查一次
+			Tooltip:
+				'''
+				煉獄模組（Infernum）每一幀都會為神明吞噬者的每一節身體重查五個地圖圖示，但圖示在遊戲中不會改變。開啟後只查一次。只在單人模式使用。
+				沒有安裝 Infernum 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		DashCooldownsEnabled: {
+			Label: 有衝刺冷卻時才倒數
+			Tooltip:
+				'''
+				煉獄模組（Infernum）每次更新都會為每個敵人檢查 256 個冷卻時間，但幾乎都是空的。開啟後先一次看完有沒有。神明吞噬者的身體對所有增益免疫的設定，也改成一步做完。只在單人模式使用。
+				沒有安裝 Infernum 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		ColosseumCheckEnabled: {
+			Label: 不在失落競技場時，不查失落競技場的音樂
+			Tooltip:
+				'''
+				UnCalamityModMusic 有一首失落競技場的音樂。每次更新都會先產生一個全新的 Boss 來查擊敗次數，最後才看玩家在不在那裡。開啟後先看玩家在不在。只在單人模式使用。
+				沒有安裝 UnCalamityModMusic 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		EntropyShotsEnabled: {
+			Label: 彈幕打不到玩家時，不找護盾
+			Tooltip:
+				'''
+				CalamityEntropy 會為每個彈幕檢查 255 個玩家欄位，看它有沒有打到護盾。開啟後，不會傷害玩家的彈幕直接略過，其他彈幕只檢查到最後一個玩家。只在單人模式使用。
+				沒有安裝 CalamityEntropy 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		SegmentSpritesEnabled: {
+			Label: 不畫神明吞噬者完全透明的那一層
+			Tooltip:
+				'''
+				煉獄模組（Infernum）的神明吞噬者在第二階段，每一節都畫六張圖，其中一種型態通常是完全透明的。開啟後不畫透明的，圖片也不再每次用名稱重查。畫面相同。只在單人模式使用。
+				沒有安裝 Infernum 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		ClearRainEnabled: {
+			Label: 不畫完全透明的核雨
+			Tooltip:
+				'''
+				Calamity 在每個世界、每一幀都會畫硫海遺爵的核雨，平常它是完全透明的。開啟後，看得見時才畫。畫面相同。只在單人模式使用。
+				沒有安裝 Calamity 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		NoBuffsEnabled: {
+			Label: 敵人身上沒有減益時，不逐一詢問
+			Tooltip:
+				'''
+				CalamityEntropy 和 CalamityOverhaul 每次更新都會問每個敵人有沒有它們的減益，CalamityEntropy 每次還會重做一份清單。開啟後，先看敵人身上有沒有任何正在倒數的效果，沒有就直接略過。結果相同。只在單人模式使用。
+				兩個模組都沒有安裝時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		FightFirstEnabled: {
+			Label: 戰鬥優先模式（結果和原本不同）
+			Tooltip:
+				'''
+				結果會和原本不同。打 Boss 時，把不急的工作往後延，把效能留給戰鬥。只在單人模式使用。
+				植物、草地、腐化等的生長和蔓延會先停下來，打完後用最多兩倍的速度補回來。最多記一小時；離開世界，沒補完的就不補。星星照樣會掉，城鎮 NPC 照樣會搬進來。
+				音樂和任務（CalamityOverhaul）改成每 6 次更新檢查一次，最多晚 0.1 秒反應。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		FightFirstCrowdsEnabled: {
+			Label: 戰鬥優先模式：敵人很多時也算
+			Tooltip:
+				'''
+				沒有 Boss，但場上有 100 個以上的敵人時，也進入戰鬥優先模式，少於 80 個才結束。關閉後只看 Boss。
+				戰鬥優先模式關閉時沒有作用。
+				'''
+		}
+
+		HiddenPlayerEnabled: {
+			Label: 略過 NoxusBoss 看不見的玩家繪製（畫面略有不同）
+			Tooltip:
+				'''
+				畫面會略有不同，和上面的功能不一樣。NoxusBoss 每一幀都會把每個玩家多畫一次，供少數特效使用。開啟後，沒有特效時就不多畫。
+				畫玩家時產生的減益粒子，會從每幀兩次變回一次；少數視覺計時器會恢復正常速度。結果就像 NoxusBoss 沒有這次多餘的繪製。只在單人模式使用。
+				沒有安裝 NoxusBoss 時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		HiddenPlayerHuntEnabled: {
+			Label: 略過古澤瑪模組看不見的玩家繪製（畫面略有不同）
+			Tooltip:
+				'''
+				畫面會略有不同，差別和上一項相同。古澤瑪模組（Calamity: Hunt of the Old God）每一幀都會為圖磚描邊把每個玩家多畫一次，但描邊幾乎都看不見。開啟後，看不見時就不多畫。只在單人模式使用。
+				沒有安裝那個模組時沒有作用。
+				載入時若是關閉的，開啟後需要重新載入模組。
+				'''
+		}
+
+		SafeMode: {
+			Label: 安全模式
+			Tooltip: 完全不安裝掛鉤。遇到問題時，用來確認是不是 Zenith Focus 造成的。
+		}
+
+		AllowUnverifiedVersions: {
+			Label: 允許未驗證的版本
+			Tooltip: 遊戲程式碼和測試過的版本不同時，補丁預設不安裝。開啟後仍會嘗試安裝，風險自負。
+		}
+	}
+}
+
+Status: {
+	Description: 顯示 Zenith Focus 各項補丁的狀態
+	Title: Zenith Focus {0}
+	Line: "{0}：{1}"
+	LineWithReason: "{0}：{1}（{2}）"
+	HitFilterCounts: hit-filter 累計：問了 {0} 次、略過 {1} 次、中途放棄 {2} 次；驗證略過 {3} 次、驗證範圍 {4} 次、不符 {5} 次
+	HitJumpCounts: hit-jump 累計：跳過 {0} 段、共 {1} 個 NPC；驗證 {2} 次、不符 {3} 次
+	HitFilterLeftTypes: "{0}：這些彈幕交給遊戲處理，因為模組的碰撞判斷丟出例外：{1}"
+	Verifying: "{0}：驗證模式開啟中，只比對、不略過。"
+	SectionSpreadCounts: section-spread（這個世界）：提前做完 {0} 塊、由遊戲處理 {1} 塊；共花 {2} 毫秒，單次最長 {3} 毫秒
+	IdleOutlineCounts: idle-outline 累計：略過 {0} 幀、照常處理 {1} 幀
+	ArenaCullCounts: arena-cull 累計：略過 {0} 顆粒子、畫出 {1} 顆
+	ShadowScanCounts: shadow-scan 累計：直接找到 {0} 次、完整搜尋 {1} 次；驗證 {2} 次、不符 {3} 次
+	MusicScanCounts: music-scan 累計：略過 {0} 個 NPC 欄位、完整搜尋 {1} 次；驗證 {2} 個 NPC、不符 {3} 次
+	LumenylScanCounts: lumenyl-scan 累計：略過 {0} 次沒有晶體的搜尋、照常搜尋 {1} 次
+	TypeFirstCounts: "{0} 累計：略過 {1} 次、照常詢問 {2} 次；驗證 {3} 次、不符 {4} 次"
+	LookupOnceCounts: "{0} 累計：執行 {1} 次，每次省下 {2} 次查詢；驗證 {3} 次、不符 {4} 次"
+	DashCooldownsCounts: dash-cooldowns 累計：沒有冷卻的敵人 {0} 次、有冷卻的 {1} 次、一步設定免疫 {2} 次；驗證 {3} 次、不符 {4} 次
+	ColosseumCheckCounts: colosseum-check 累計：略過 {0} 次、人在競技場裡 {1} 次、因為 0 號敵人有血條而照做 {2} 次；驗證 {3} 次、不符 {4} 次
+	EntropyShotsCounts: entropy-shots 累計：打不到玩家的 {0} 次、只檢查到最後一個玩家的 {1} 次、完整檢查 {2} 次；驗證 {3} 次、不符 {4} 次
+	SegmentSpritesCounts: segment-sprites 累計：少畫 {0} 張、畫了 {1} 張、因為繪製狀態特別而全部照畫 {2} 節
+	ClearRainCounts: clear-rain 累計：略過大圖 {0} 次、略過雨滴 {1} 次、照常繪製 {2} 次
+	NoBuffsCounts: no-buffs 累計：略過 {0} 次、照常詢問 {1} 次；驗證 {2} 次、不符 {3} 次
+	FightFirstNow: "fight-first 現在：{0}。還要補的生長：遊戲 {1} 秒、Calamity {2} 秒"
+	FightFirstNone: 沒有啟動
+	FightFirstBoss: 啟動中，因為有 Boss
+	FightFirstCrowd: 啟動中，因為敵人很多
+	FightFirstCounts: fight-first 累計（結果和原本不同）：延後生長 {0} 次；少做的檢查：音樂 {1} 次、任務 {2} 次
+	HiddenPlayerCounts: hidden-player 累計（畫面略有不同）：略過 {0} 次繪製、照常繪製 {1} 次
+	HiddenPlayerHuntCounts: hidden-player-hunt 累計（畫面略有不同）：略過 {0} 次繪製、照常繪製 {1} 次
+	BlockedByNoxusBoss: "{0}：這個版本的 NoxusBoss 無法得知它何時停用圖磚，所以沒有動作。"
+	CannotVerify: "{0} 不能驗證：沒有驗證模式、沒有在執行，或是現在不能裝卸掛鉤。"
+	HooksStay: "{0}：有其他執行緒也會呼叫它掛鉤的函式。重新載入模組之前，掛鉤會維持現狀，開關只切換要不要作用。"
+	ExcludedAiStyles: 其他模組要求排除的 AI 類型：{0} 種（這個版本沒有功能會用到）
+}
+
+States: {
+	NotInstalled: 未安裝，執行遊戲原本的程式碼
+	Standby: 待命中，目前執行遊戲原本的程式碼
+	Active: 啟用
+	AutoDisabled: 這次遊戲中已停用，執行遊戲原本的程式碼
+	Removed: 這次遊戲中已停用並拆除掛鉤，執行遊戲原本的程式碼
+}
+
+Reasons: {
+	TurnedOff: 設定為關閉
+	StillLoading: 模組還在載入
+	Multiplayer: 多人連線時不使用
+	SafeMode: 安全模式
+	TargetMissing: 找不到相符的遊戲函式：{0}
+	UnknownFingerprint: 遊戲程式碼和測試過的版本不同：{0}
+	EditSiteNotUnique: 要修改的位置不是剛好一處：{0}
+	ConflictingMod: 與模組 {0} 衝突
+	DisabledByMod: 其他模組要求關閉：{0}
+	ForeignIlEdit: 其他模組改寫了同一個函式：{0}
+	ForeignDetour: 其他模組掛鉤了同一個函式：{0}
+	ForeignSideEffect: 其他模組的掛鉤除了回答還會做別的事，不能略過：{0}
+	CheckFailed: 檢查或安裝時發生錯誤：{0}
+	PatchException: 執行時發生例外：{0}
+	HookLost: 掛鉤被外部移除：{0}
+	UncheckedModVersion: Zenith Focus 還沒有檢查過 {0} 的這個版本
+}

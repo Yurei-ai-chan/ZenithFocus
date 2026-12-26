@@ -1,0 +1,4 @@
+Synthetic load for measuring ZenithFocus. Test environments only, not for release.
+
+It only spawns things when both the world name and the character name start with "STBench".
+Type /stl in chat for usage.

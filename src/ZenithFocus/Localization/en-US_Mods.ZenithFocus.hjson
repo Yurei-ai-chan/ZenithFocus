@@ -1,0 +1,316 @@
+Configs: {
+	ZenithFocusConfig: {
+		DisplayName: Zenith Focus Settings
+
+		Enabled: {
+			Label: Enable Zenith Focus
+			Tooltip:
+				'''
+				Master switch. When off, every patch runs the original game code.
+				Patches that were on when mods loaded can be turned off and on again at any time.
+				'''
+		}
+
+		NullProbeEnabled: {
+			Label: Null patch (for testing)
+			Tooltip:
+				'''
+				Changes no game behavior and makes nothing faster. It only tests the guard and shows what hooks cost.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		HitFilterEnabled: {
+			Label: Hit filter
+			Tooltip:
+				'''
+				Checks first whether a projectile touches an NPC, and asks other mods "can this hit?" only if it does. Single player only.
+				Mods that do extra work inside that question are looked for at load time and left alone, but one could be missed.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		HitJumpEnabled: {
+			Label: Hit filter: go straight to the next NPC
+			Tooltip:
+				'''
+				Leaves out whole stretches of NPCs that a projectile does not touch, instead of looking at each one. Only does something while the hit filter runs. Single player only.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		SectionSpreadEnabled: {
+			Label: Spread terrain framing
+			Tooltip:
+				'''
+				When a new area comes into view, the game works out the look of a whole block of terrain at once, which causes a hitch. This does it in small steps beforehand. Single player only.
+				When you move too fast for it to finish in time, the hitch remains.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		IdleOutlineEnabled: {
+			Label: Skip the invisible tile outline
+			Tooltip:
+				'''
+				Calamity: Hunt of the Old God prepares an outline around tiles in every frame, for one attack of one boss. This leaves it out while the outline is invisible. Single player only.
+				Does nothing without that mod.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		ArenaCullEnabled: {
+			Label: Skip arena particles outside the screen
+			Tooltip:
+				'''
+				The border of the Supreme Calamitas arena consists of thousands of particles, most of them outside the screen. This only handles those that can be seen. Single player only.
+				Does nothing without Calamity.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		ShadowScanEnabled: {
+			Label: Shorten the search for shadow projectiles
+			Tooltip:
+				'''
+				Twice per frame, Infernum looks through everything all mods attached to each projectile, to find its own part. This leads it straight there. Single player only.
+				Does nothing without Infernum.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		MusicScanEnabled: {
+			Label: Shorten the search for boss music
+			Tooltip:
+				'''
+				In every update, each boss music of Calamity compares all NPCs with its boss, and asks again for each NPC which boss that is. This asks once. Single player only.
+				Does nothing without Calamity.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		LumenylScanEnabled: {
+			Label: Shorten the search for Lumenyl crystals
+			Tooltip:
+				'''
+				In every update, Infernum checks 32,000 tiles around the player for Lumenyl crystals, which only grow in the Abyss. This looks first whether there is any, many tiles at a time. Single player only.
+				Does nothing without Infernum.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		GoozmaCheckEnabled: {
+			Label: Skip the search for Goozma and Astrageldon
+			Tooltip:
+				'''
+				For every enemy in every update, Calamity: Hunt of the Old God looks for two bosses, and only then checks whether the enemy is one of them. This checks first. Single player only.
+				Does nothing without that mod and Catalyst.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		OldDukeCheckEnabled: {
+			Label: Skip the question to Infernum for every enemy
+			Tooltip:
+				'''
+				For every enemy in every update, NoxusBoss asks Infernum whether it is on, and only then checks whether the enemy is the Old Duke. This checks first. Single player only.
+				Does nothing without NoxusBoss and Infernum.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		BossNumbersEnabled: {
+			Label: Look up boss numbers once
+			Tooltip:
+				'''
+				For every enemy in every update, Calamity looks up the numbers of about 55 bosses. They never change during the game, so this looks them up once. Single player only.
+				Does nothing without Calamity.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		MapIconsEnabled: {
+			Label: Look up the map icons of the Devourer of Gods once
+			Tooltip:
+				'''
+				In every frame, Infernum looks up five map icons for every part of the Devourer of Gods. They never change during the game, so this looks them up once. Single player only.
+				Does nothing without Infernum.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		DashCooldownsEnabled: {
+			Label: Count down dash cooldowns only when there are any
+			Tooltip:
+				'''
+				For every enemy in every update, Infernum goes through 256 cooldowns that are almost always empty. This looks at all of them at once first. The Devourer of Gods also becomes immune to all buffs in one step. Single player only.
+				Does nothing without Infernum.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		ColosseumCheckEnabled: {
+			Label: Ask about the Lost Colosseum music only inside the Lost Colosseum
+			Tooltip:
+				'''
+				UnCalamityModMusic has music for the Lost Colosseum. In every update it makes a new boss to look up how often you have beaten it, and only then checks whether you are there. This checks first. Single player only.
+				Does nothing without UnCalamityModMusic.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		EntropyShotsEnabled: {
+			Label: Do not look for shields for projectiles that cannot hit one
+			Tooltip:
+				'''
+				For every projectile, CalamityEntropy goes through 255 player slots to see whether it hits a shield. This skips projectiles that cannot hurt a player, and goes only up to the last player for the others. Single player only.
+				Does nothing without CalamityEntropy.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		SegmentSpritesEnabled: {
+			Label: Do not draw the transparent form of the Devourer of Gods
+			Tooltip:
+				'''
+				In the second phase of Infernum's Devourer of Gods, every part of the body draws six sprites, and one of its two forms is usually fully transparent. This leaves those out and no longer looks up the images by name every time. It looks the same. Single player only.
+				Does nothing without Infernum.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		ClearRainEnabled: {
+			Label: Do not draw transparent nuclear rain
+			Tooltip:
+				'''
+				Calamity draws the nuclear rain of the Old Duke in every world and every frame, although it is usually fully transparent. This draws it only while it can be seen. It looks the same. Single player only.
+				Does nothing without Calamity.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		NoBuffsEnabled: {
+			Label: Do not ask enemies without any buff
+			Tooltip:
+				'''
+				CalamityEntropy and CalamityOverhaul ask every enemy in every update for their own debuffs, and CalamityEntropy makes a new list each time. This first looks whether any buff is running on the enemy, and skips the questions when none is. The result is the same. Single player only.
+				Does nothing when neither of these two mods is installed.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		FightFirstEnabled: {
+			Label: Fight-first mode (changes the result)
+			Tooltip:
+				'''
+				CHANGES THE RESULT. During a boss fight, work that can wait is put off, to leave more time for the fight. Single player only.
+				Plants, grass, corruption and so on stop growing and spreading, and catch up after the fight at up to twice the speed. At most one hour is remembered, and what is left is dropped when you leave the world. Stars still fall and town NPCs still move in.
+				Music and quests (CalamityOverhaul) are checked in every sixth update, so they react up to 0.1 s later.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		FightFirstCrowdsEnabled: {
+			Label: Fight-first mode: also for many enemies
+			Tooltip:
+				'''
+				Without a boss, 100 enemies or more also start fight-first mode. It ends below 80. When this is off, only bosses count.
+				Does nothing while fight-first mode is off.
+				'''
+		}
+
+		HiddenPlayerEnabled: {
+			Label: Skip the hidden player drawing of NoxusBoss (looks slightly different)
+			Tooltip:
+				'''
+				LOOKS SLIGHTLY DIFFERENT. NoxusBoss draws every player a second time in every frame, for effects that are rarely active. This leaves that drawing out while none is.
+				Dust of debuffs that is made while a player is drawn then appears once per frame and not twice, and a few visual timers run at their normal speed: as if NoxusBoss did not have this extra drawing. Single player only.
+				Does nothing without NoxusBoss.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		HiddenPlayerHuntEnabled: {
+			Label: Skip the hidden player drawing of Hunt of the Old God (looks slightly different)
+			Tooltip:
+				'''
+				LOOKS SLIGHTLY DIFFERENT, in the same way as the setting above. Calamity: Hunt of the Old God draws every player a second time in every frame, for an outline that is almost always invisible. This leaves that drawing out while nobody can see it. Single player only.
+				Does nothing without that mod.
+				If it was off when mods loaded, turning it on needs a mod reload.
+				'''
+		}
+
+		SafeMode: {
+			Label: Safe mode
+			Tooltip: Installs no hooks at all. Use this to check whether Zenith Focus causes a problem.
+		}
+
+		AllowUnverifiedVersions: {
+			Label: Allow unverified versions
+			Tooltip: Patches are not installed when the game code differs from the tested version. Turn this on to try anyway, at your own risk.
+		}
+	}
+}
+
+Status: {
+	Description: Shows the state of every Zenith Focus patch
+	Title: Zenith Focus {0}
+	Line: "{0}: {1}"
+	LineWithReason: "{0}: {1} ({2})"
+	HitFilterCounts: "hit-filter totals: asked {0}, skipped {1}, gave up on a projectile {2}; verified {3} skips and {4} pairs of rectangles, mismatches {5}"
+	HitJumpCounts: "hit-jump totals: {0} jumps over {1} NPCs; verified {2} questions in jumps, mismatches {3}"
+	HitFilterLeftTypes: "{0}: projectile types left to the game, because a mod's collision test threw an exception: {1}"
+	Verifying: "{0}: verify mode is on. It only compares and skips nothing."
+	SectionSpreadCounts: "section-spread in this world: finished {0} sections early, left {1} to the game; {2} ms in total, {3} ms at most in one update"
+	IdleOutlineCounts: "idle-outline totals: left out in {0} frames, done in {1}"
+	ArenaCullCounts: "arena-cull totals: left out {0} particles, drew {1}"
+	ShadowScanCounts: "shadow-scan totals: {0} short searches, {1} full ones; verified {2}, mismatches {3}"
+	MusicScanCounts: "music-scan totals: skipped {0} NPC slots, {1} full searches; verified {2} NPCs, mismatches {3}"
+	LumenylScanCounts: "lumenyl-scan totals: left out {0} searches without a crystal, done {1}"
+	TypeFirstCounts: "{0} totals: left out {1} questions, asked {2}; verified {3}, mismatches {4}"
+	LookupOnceCounts: "{0} totals: called {1} times without its {2} lookups; verified {3}, mismatches {4}"
+	DashCooldownsCounts: "dash-cooldowns totals: {0} enemies without a cooldown, {1} with one, made {2} immune in one step; verified {3}, mismatches {4}"
+	ColosseumCheckCounts: "colosseum-check totals: skipped {0}, inside the Colosseum {1}, done as always because enemy 0 has a health bar {2}; verified {3}, mismatches {4}"
+	EntropyShotsCounts: "entropy-shots totals: {0} harmless, {1} checked up to the last player, {2} in full; verified {3}, mismatches {4}"
+	SegmentSpritesCounts: "segment-sprites totals: left out {0} sprites, drew {1}, drew all of {2} parts because of a special drawing state"
+	ClearRainCounts: "clear-rain totals: left out the sheets {0} times and the drops {1} times, drew {2} times"
+	NoBuffsCounts: "no-buffs totals: skipped {0}, asked {1}; verified {2}, mismatches {3}"
+	FightFirstNow: "fight-first now: {0}. Growth still to catch up: game {1} s, Calamity {2} s"
+	FightFirstNone: not running
+	FightFirstBoss: running, because there is a boss
+	FightFirstCrowd: running, because there are many enemies
+	FightFirstCounts: "fight-first totals (changes the result): growth put off {0} times; checks left out: music {1}, quests {2}"
+	HiddenPlayerCounts: "hidden-player totals (looks slightly different): left out {0} drawings, done {1}"
+	HiddenPlayerHuntCounts: "hidden-player-hunt totals (looks slightly different): left out {0} drawings, done {1}"
+	BlockedByNoxusBoss: "{0}: does nothing, because this version of NoxusBoss does not tell when it disables tiles."
+	CannotVerify: "{0} cannot be verified: it has no verify mode, it is not running, or its hooks cannot be moved now."
+	HooksStay: "{0}: another thread also calls a method it hooks. Its hooks stay as they are until mods are reloaded, and turning it on or off only sets a switch."
+	ExcludedAiStyles: "AI styles other mods asked to exclude: {0} (no feature in this version uses them)"
+}
+
+States: {
+	NotInstalled: Not installed, the original game code runs
+	Standby: Not running, the original game code runs
+	Active: Active
+	AutoDisabled: Turned off for this session, the original game code runs
+	Removed: Turned off for this session and hooks removed, the original game code runs
+}
+
+Reasons: {
+	TurnedOff: turned off in settings
+	StillLoading: mods are still loading
+	Multiplayer: not used in multiplayer
+	SafeMode: safe mode
+	TargetMissing: "no matching game method: {0}"
+	UnknownFingerprint: "game code differs from the tested version: {0}"
+	EditSiteNotUnique: "the place to edit was not found exactly once: {0}"
+	ConflictingMod: conflicts with the mod {0}
+	DisabledByMod: "another mod asked for it: {0}"
+	ForeignIlEdit: "another mod edited the same method: {0}"
+	ForeignDetour: "another mod hooked the same method: {0}"
+	ForeignSideEffect: "a hook of another mod that would be skipped does more than answer: {0}"
+	CheckFailed: "checking or installing failed: {0}"
+	PatchException: "an exception was thrown while it ran: {0}"
+	HookLost: "the hook was removed from outside: {0}"
+	UncheckedModVersion: "this version of {0} has not been checked with Zenith Focus yet"
+}

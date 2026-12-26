@@ -1,0 +1,96 @@
+# One fight per line for boss-run.py: name, and the updates before the first recording when 900 is too short.
+# Left out because they are parts, second forms or doubles of a fight below: body, tail and arm segments, MoonLordHand, MoonLordHead, BrainIllusion, FalseBrain,
+# AresEnergyKatana, AresGaussNuke, BoreanStriderPopped, FallenBeholder2, ForgottenOneCracked, ForgottenOneReleased, LichHeadless, SpiritRing, Spazmatism (Retinazer alone).
+# Left out because it is no fight: BossDummy, TorchGod. Leave at once when called alone: Artemis (Apollo stands for both), GreatSandShark.
+CalamityMod/DesertScourgeHead
+CalamityMod/Crabulon
+CalamityMod/HiveMind
+CalamityMod/PerforatorHive
+CalamityMod/SlimeGodCore
+CalamityMod/Cryogen
+CalamityMod/AquaticScourgeHead
+CalamityMod/BrimstoneElemental
+CalamityMod/CalamitasClone
+CalamityMod/Anahita
+CalamityMod/Leviathan
+CalamityMod/AstrumAureus
+CalamityMod/PlaguebringerGoliath
+CalamityMod/RavagerBody
+CalamityMod/AstrumDeusHead
+CalamityMod/ProfanedGuardianCommander
+CalamityMod/Dragonfolly
+CalamityMod/Providence
+CalamityMod/StormWeaverHead
+CalamityMod/CeaselessVoid
+CalamityMod/Signus
+CalamityMod/Polterghast
+CalamityMod/OldDuke
+CalamityMod/DevourerofGodsHead 2400
+CalamityMod/Yharon
+CalamityMod/AresBody
+CalamityMod/ThanatosHead
+CalamityMod/Apollo
+CalamityMod/SupremeCalamitas 1200
+CalamityMod/PrimordialWyrmHead
+CalamityHunt/Goozma 1200
+CatalystMod/Astrageldon
+HypnosMod/HypnosBoss
+CalamityEntropy/AcropolisMachine
+CalamityEntropy/Apsychos
+CalamityEntropy/ChaoticCell
+CalamityEntropy/CruiserHead
+CalamityEntropy/Luminaris
+CalamityEntropy/NihilityActeriophage
+CalamityEntropy/SpiritFountain
+CalamityEntropy/TheProphet
+CalamityEntropy/VoidDestroyer
+CalamityEntropy/VoidPope
+CalamityOverhaul/BssHead
+CalamityOverhaul/DeepGaolWraith
+CalamityOverhaul/FoundryOverseer
+CalamityOverhaul/FssHead
+CalamityOverhaul/SeaShrimpBoss
+CalamityOverhaul/Undrowned
+CalValEX/Meldosaurus
+CalValEX/Fogbound
+UnofficialCalamityWhips/ScraperOfStarsHead
+Terraria/KingSlime
+Terraria/EyeofCthulhu
+Terraria/EaterofWorldsHead
+Terraria/BrainofCthulhu
+Terraria/QueenBee
+Terraria/SkeletronHead
+Terraria/Deerclops
+Terraria/QueenSlimeBoss
+Terraria/TheDestroyer
+Terraria/Retinazer
+Terraria/SkeletronPrime
+Terraria/Plantera
+Terraria/Golem
+Terraria/DukeFishron
+Terraria/HallowBoss
+Terraria/CultistBoss
+Terraria/MoonLordCore
+Terraria/MartianSaucerCore
+ThoriumMod/TheGrandThunderBird
+ThoriumMod/QueenJellyfish
+ThoriumMod/Viscount
+ThoriumMod/GraniteEnergyStorm
+ThoriumMod/BuriedChampion
+ThoriumMod/StarScouter
+ThoriumMod/BoreanStrider
+ThoriumMod/FallenBeholder
+ThoriumMod/Lich
+ThoriumMod/ForgottenOne
+ThoriumMod/Aquaius
+ThoriumMod/Omnicide
+ThoriumMod/SlagFury
+ThoriumMod/DreamEater
+# Last, because they change the sky, the place or the world most.
+InfernumMode/BereftVassal
+NoxusBoss/MarsBody 1200
+NoxusBoss/AvatarRift 1200
+NoxusBoss/AvatarOfEmptiness 1200
+NoxusBoss/NamelessDeityBoss 1200
+Terraria/WallofFlesh
+CalamityMod/THELORDE

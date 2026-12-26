@@ -1,0 +1,316 @@
+Configs: {
+	ZenithFocusConfig: {
+		DisplayName: Zenith Focus 設定
+
+		Enabled: {
+			Label: Zenith Focusを有効にする
+			Tooltip:
+				'''
+				全体のスイッチ。オフにすると、すべてのパッチが元のゲームコードを実行する。
+				MODのロード時にオンだったパッチは、いつでもオフにしたりオンに戻したりできる。
+				'''
+		}
+
+		NullProbeEnabled: {
+			Label: 空のパッチ（テスト用）
+			Tooltip:
+				'''
+				ゲームの動作は変わらず、何も速くならない。保護機構のテストと、フックの負荷の確認にだけ使う。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		HitFilterEnabled: {
+			Label: 命中フィルター
+			Tooltip:
+				'''
+				発射体がNPCに触れているかを先に調べ、触れているときだけ他のMODに「当たるか？」と問い合わせる。シングルプレイ専用。
+				問い合わせの中で別の処理もするMODは、ロード時に探して対象から外す。ただし見落とす可能性はある。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		HitJumpEnabled: {
+			Label: 命中フィルター：次のNPCへ直接進む
+			Tooltip:
+				'''
+				発射体が触れていないNPCを1体ずつ調べず、まとめて飛ばす。命中フィルターの動作中だけ効果がある。シングルプレイ専用。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		SectionSpreadEnabled: {
+			Label: 地形の見た目の計算を分散
+			Tooltip:
+				'''
+				新しい場所が画面に入ると、ゲームはその一帯の地形の見た目を一度に計算するため、カクつく。これを事前に少しずつ済ませておく。シングルプレイ専用。
+				移動が速すぎて間に合わないときは、カクつきが残る。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		IdleOutlineEnabled: {
+			Label: 見えないタイルの輪郭を省く
+			Tooltip:
+				'''
+				Calamity: Hunt of the Old Godは、あるボスの1つの攻撃のために、タイルの輪郭を毎フレーム準備している。輪郭が見えない間はこれを省く。シングルプレイ専用。
+				Hunt of the Old Godがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		ArenaCullEnabled: {
+			Label: 画面外にあるアリーナのパーティクルを省く
+			Tooltip:
+				'''
+				Supreme Calamitasのアリーナの境界は数千個のパーティクルでできていて、そのほとんどは画面の外にある。見えるものだけを処理する。シングルプレイ専用。
+				Calamityがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		ShadowScanEnabled: {
+			Label: 影の発射体の検索を短縮
+			Tooltip:
+				'''
+				Infernumは1フレームに2回、全MODが各発射体に付けたデータをすべて調べ、その中から自分のデータを探している。これを直接見つけられるようにする。シングルプレイ専用。
+				Infernumがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		MusicScanEnabled: {
+			Label: ボス曲の検索を短縮
+			Tooltip:
+				'''
+				Calamityの各ボス曲は、更新のたびに全NPCを自分のボスと見比べ、しかもそれがどのボスかをNPCごとに問い合わせ直している。この問い合わせを1回で済ませる。シングルプレイ専用。
+				Calamityがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		LumenylScanEnabled: {
+			Label: Lumenylクリスタルの検索を短縮
+			Tooltip:
+				'''
+				Infernumは更新のたびに、プレイヤーの周囲32,000タイルを調べてLumenylクリスタルを探すが、これはAbyssにしか生えない。1つでもあるかどうかを、先に多数のタイルをまとめて調べる。シングルプレイ専用。
+				Infernumがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		GoozmaCheckEnabled: {
+			Label: GoozmaとAstrageldonの検索を省く
+			Tooltip:
+				'''
+				Calamity: Hunt of the Old Godは、更新のたびに敵1体ごとに2種のボスを探し、そのあとでようやく、その敵がどちらかのボスかを確かめている。この確認を先に行う。シングルプレイ専用。
+				Hunt of the Old GodとCatalystの両方が必要。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		OldDukeCheckEnabled: {
+			Label: 敵ごとのInfernumへの問い合わせを省く
+			Tooltip:
+				'''
+				NoxusBossは、更新のたびに敵1体ごとにInfernumがオンかどうかを問い合わせ、そのあとでようやく、その敵がOld Dukeかを確かめている。この確認を先に行う。シングルプレイ専用。
+				NoxusBossとInfernumの両方が必要。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		BossNumbersEnabled: {
+			Label: ボスのIDを1回だけ調べる
+			Tooltip:
+				'''
+				Calamityは、更新のたびに敵1体ごとに約55種のボスのIDを調べている。ゲーム中に変わることはないので、1回だけ調べる。シングルプレイ専用。
+				Calamityがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		MapIconsEnabled: {
+			Label: Devourer of Godsのマップアイコンを1回だけ調べる
+			Tooltip:
+				'''
+				Infernumは毎フレーム、Devourer of Godsの部位ごとに5つのマップアイコンを調べている。ゲーム中に変わることはないので、1回だけ調べる。シングルプレイ専用。
+				Infernumがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		DashCooldownsEnabled: {
+			Label: ダッシュのクールダウンは、あるときだけ減らす
+			Tooltip:
+				'''
+				Infernumは、更新のたびに敵1体ごとに、ほぼ常に空の256個のクールダウンを順に処理している。先に全部をまとめて確認する。Devourer of Godsを全バフ無効にする処理も一度に済ませる。シングルプレイ専用。
+				Infernumがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		ColosseumCheckEnabled: {
+			Label: Lost Colosseumの曲の確認は、Lost Colosseumの中だけで行う
+			Tooltip:
+				'''
+				UnCalamityModMusicにはLost Colosseumの曲がある。更新のたびにボスを新しく作って撃破回数を調べ、そのあとでようやく、プレイヤーがそこにいるかを確かめている。この確認を先に行う。シングルプレイ専用。
+				UnCalamityModMusicがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		EntropyShotsEnabled: {
+			Label: シールドに当たらない発射体ではシールドを探さない
+			Tooltip:
+				'''
+				CalamityEntropyは、シールドに当たるかを見るために、発射体ごとにプレイヤー枠255個を調べている。プレイヤーにダメージを与えられない発射体は飛ばし、それ以外は最後のプレイヤーまでだけ調べる。シングルプレイ専用。
+				CalamityEntropyがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		SegmentSpritesEnabled: {
+			Label: Devourer of Godsの透明な形態を描画しない
+			Tooltip:
+				'''
+				InfernumのDevourer of Godsの第2フェーズでは、体の部位ごとに6枚のスプライトを描画するが、2つある形態の片方はたいてい完全に透明になっている。その分の描画を省き、画像を毎回名前で探すのもやめる。見た目は同じ。シングルプレイ専用。
+				Infernumがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		ClearRainEnabled: {
+			Label: 透明な核の雨を描画しない
+			Tooltip:
+				'''
+				CalamityはOld Dukeの核の雨を、たいてい完全に透明なのに、どのワールドでも毎フレーム描画している。見えるときだけ描画する。見た目は同じ。シングルプレイ専用。
+				Calamityがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		NoBuffsEnabled: {
+			Label: バフのない敵への問い合わせを省く
+			Tooltip:
+				'''
+				CalamityEntropyとCalamityOverhaulは、更新のたびに自分のデバフがあるかをすべての敵に問い合わせ、CalamityEntropyは毎回新しいリストも作る。敵に何かバフが付いているかを先に調べ、なければ問い合わせを省く。結果は同じ。シングルプレイ専用。
+				この2つのMODがどちらもなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		FightFirstEnabled: {
+			Label: 戦闘優先モード（結果が変わる）
+			Tooltip:
+				'''
+				【結果が変わる】ボス戦の間、急がない処理を後回しにして、戦闘に使える時間を増やす。シングルプレイ専用。
+				植物、草、不浄などは成長と侵食が止まり、戦闘後に最大2倍の速さで取り戻す。繰り越せるのは最大1時間分で、残りはワールドを出ると消える。流れ星はこれまでどおり降り、タウンNPCも入居してくる。
+				音楽とクエスト（CalamityOverhaul）の判定は更新6回につき1回になるため、反応が最大0.1秒遅れる。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		FightFirstCrowdsEnabled: {
+			Label: 戦闘優先モード：敵が多いときも
+			Tooltip:
+				'''
+				ボスがいなくても、敵が100体以上になると戦闘優先モードに入り、80体を下回ると終わる。オフにすると、ボスだけが対象になる。
+				戦闘優先モードがオフの間は効果なし。
+				'''
+		}
+
+		HiddenPlayerEnabled: {
+			Label: NoxusBossの見えないプレイヤー描画を省く（見た目が少し変わる）
+			Tooltip:
+				'''
+				【見た目が少し変わる】NoxusBossは、めったに使われないエフェクトのために、毎フレームすべてのプレイヤーをもう一度描画している。エフェクトが1つも動いていない間は、この描画を省く。
+				そのとき、プレイヤーの描画中に出るデバフのダストは1フレームに2回ではなく1回になり、一部の見た目用タイマーは通常の速度で進む。NoxusBossにこの余分な描画がない場合と同じ状態になる。シングルプレイ専用。
+				NoxusBossがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		HiddenPlayerHuntEnabled: {
+			Label: Hunt of the Old Godの見えないプレイヤー描画を省く（見た目が少し変わる）
+			Tooltip:
+				'''
+				【見た目が少し変わる】変わり方は上の設定と同じ。Calamity: Hunt of the Old Godは、ほぼ常に見えない輪郭のために、毎フレームすべてのプレイヤーをもう一度描画している。誰にも見えない間は、この描画を省く。シングルプレイ専用。
+				Hunt of the Old Godがなければ効果なし。
+				ロード時にオフだった場合、オンにするにはMODの再読み込みが必要。
+				'''
+		}
+
+		SafeMode: {
+			Label: セーフモード
+			Tooltip: フックを一切入れない。問題の原因がZenith Focusかどうかを確かめるときに使う。
+		}
+
+		AllowUnverifiedVersions: {
+			Label: 未確認のバージョンを許可
+			Tooltip: ゲームコードがテスト済みのバージョンと違う場合、パッチは適用されない。オンにすると、それでも適用を試みる。自己責任で。
+		}
+	}
+}
+
+Status: {
+	Description: Zenith Focusの全パッチの状態を表示
+	Title: Zenith Focus {0}
+	Line: "{0}: {1}"
+	LineWithReason: "{0}: {1}（{2}）"
+	HitFilterCounts: "hit-filter 累計: 問い合わせ {0}、省略 {1}、途中でゲームに任せた発射体 {2} / 検証した省略 {3}、検証した矩形の組 {4}、不一致 {5}"
+	HitJumpCounts: "hit-jump 累計: ジャンプ {0}回でNPC {1}体を省略 / ジャンプ内で検証した問い合わせ {2}、不一致 {3}"
+	HitFilterLeftTypes: "{0}: MODの当たり判定で例外が発生したため、ゲームに任せた発射体の種類: {1}"
+	Verifying: "{0}: 検証モードがオン。比較だけを行い、何も省略しない。"
+	SectionSpreadCounts: "section-spread（このワールド）: 事前に完了 {0}区画、ゲームに任せた {1}区画 / 合計 {2} ms、1回の更新で最大 {3} ms"
+	IdleOutlineCounts: "idle-outline 累計: 省略 {0}フレーム、実行 {1}フレーム"
+	ArenaCullCounts: "arena-cull 累計: 省略したパーティクル {0}、描画 {1}"
+	ShadowScanCounts: "shadow-scan 累計: 短縮した検索 {0}、通常の検索 {1} / 検証 {2}、不一致 {3}"
+	MusicScanCounts: "music-scan 累計: 省略したNPC枠 {0}、通常の検索 {1} / 検証したNPC {2}、不一致 {3}"
+	LumenylScanCounts: "lumenyl-scan 累計: クリスタルがなく省略した検索 {0}、実行 {1}"
+	TypeFirstCounts: "{0} 累計: 省略した問い合わせ {1}、実行 {2} / 検証 {3}、不一致 {4}"
+	LookupOnceCounts: "{0} 累計: 呼び出し {1}回、毎回 {2}件の検索を省略 / 検証 {3}、不一致 {4}"
+	DashCooldownsCounts: "dash-cooldowns 累計: クールダウンのない敵 {0}、ある敵 {1}、一度に無効化を設定 {2} / 検証 {3}、不一致 {4}"
+	ColosseumCheckCounts: "colosseum-check 累計: 省略 {0}、Colosseumの中 {1}、敵0に体力バーがあるため通常どおり実行 {2} / 検証 {3}、不一致 {4}"
+	EntropyShotsCounts: "entropy-shots 累計: 無害 {0}、最後のプレイヤーまで確認 {1}、すべて確認 {2} / 検証 {3}、不一致 {4}"
+	SegmentSpritesCounts: "segment-sprites 累計: 省略したスプライト {0}、描画 {1}、特殊な描画状態のため全部描画した部位 {2}"
+	ClearRainCounts: "clear-rain 累計: 雨の幕を省略 {0}回、雨粒を省略 {1}回、描画 {2}回"
+	NoBuffsCounts: "no-buffs 累計: 省略 {0}、問い合わせ {1} / 検証 {2}、不一致 {3}"
+	FightFirstNow: "fight-first 現在: {0}。これから取り戻す成長: ゲーム {1}秒、Calamity {2}秒"
+	FightFirstNone: 停止中
+	FightFirstBoss: 動作中（ボスがいるため）
+	FightFirstCrowd: 動作中（敵が多いため）
+	FightFirstCounts: "fight-first 累計（結果が変わる）: 成長の後回し {0}回 / 省略した判定: 音楽 {1}、クエスト {2}"
+	HiddenPlayerCounts: "hidden-player 累計（見た目が少し変わる）: 省略した描画 {0}、実行 {1}"
+	HiddenPlayerHuntCounts: "hidden-player-hunt 累計（見た目が少し変わる）: 省略した描画 {0}、実行 {1}"
+	BlockedByNoxusBoss: "{0}: 効果なし。このバージョンのNoxusBossでは、タイルを無効にするタイミングが分からないため。"
+	CannotVerify: "{0} は検証できない。検証モードがない、動作していない、または今はフックを付け外しできない。"
+	HooksStay: "{0}: フック先のメソッドが別のスレッドからも呼ばれている。MODを再読み込みするまでフックはそのまま残り、オン／オフはスイッチの切り替えだけになる。"
+	ExcludedAiStyles: "他のMODが除外を求めたAIスタイル: {0}（このバージョンで使う機能はない）"
+}
+
+States: {
+	NotInstalled: 未適用、元のゲームコードを実行
+	Standby: 停止中、元のゲームコードを実行
+	Active: 動作中
+	AutoDisabled: このセッションではオフ、元のゲームコードを実行
+	Removed: このセッションではオフ、フックも解除済み、元のゲームコードを実行
+}
+
+Reasons: {
+	TurnedOff: 設定でオフ
+	StillLoading: MODのロード中
+	Multiplayer: マルチプレイでは使用しない
+	SafeMode: セーフモード
+	TargetMissing: "一致するゲームのメソッドがない: {0}"
+	UnknownFingerprint: "ゲームコードがテスト済みのバージョンと違う: {0}"
+	EditSiteNotUnique: "変更箇所がちょうど1か所に決まらない: {0}"
+	ConflictingMod: MOD {0} と競合
+	DisabledByMod: "他のMODからの要求: {0}"
+	ForeignIlEdit: "他のMODが同じメソッドを書き換えている: {0}"
+	ForeignDetour: "他のMODが同じメソッドをフックしている: {0}"
+	ForeignSideEffect: "省略されるはずの他のMODのフックが、応答以外の処理もしている: {0}"
+	CheckFailed: "確認または適用に失敗: {0}"
+	PatchException: "実行中に例外が発生: {0}"
+	HookLost: "フックが外部から解除された: {0}"
+	UncheckedModVersion: "このバージョンの {0} は、Zenith Focusではまだ確認していない"
+}

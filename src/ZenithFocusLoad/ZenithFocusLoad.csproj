@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ZenithFocusLoad</AssemblyName>
+    <RootNamespace>ZenithFocusLoad</RootNamespace>
+    <!-- Published mods are optimized builds; a Debug build would make our own code slower than theirs. -->
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <Import Project="$(TModLoaderDir)\tMLMod.targets" />
+</Project>

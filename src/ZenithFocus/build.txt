@@ -1,0 +1,7 @@
+displayName = Zenith Focus - Smoother Boss Fights (Beta)
+author = Yurei
+version = 0.10.1
+homepage = https://github.com/Yurei-ai-chan/ZenithFocus
+side = Client
+buildIgnore = bin\*, obj\*, .vs\*, Properties\*, Localization-1.4.5\*, *.csproj, *.csproj.user, *.sln, *.md, description_workshop.txt, changelog.txt, icon_workshop.png
+includeSource = false

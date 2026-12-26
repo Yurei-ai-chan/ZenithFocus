@@ -1,0 +1,15 @@
+name: Slow scene or idea / 建議 / 建议 / 提案 / 제안
+description: A fight or a mod that is still slow, or a mod you would like to see supported
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Which scene or mod is slow, or what is your idea?
+      description: Any of these languages is fine — English, 繁體中文, 简体中文, 日本語, 한국어.
+    validations:
+      required: true
+  - type: textarea
+    id: numbers
+    attributes:
+      label: Frame rate, your processor and graphics card, and the big mods you use

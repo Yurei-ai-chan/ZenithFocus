@@ -1,0 +1,316 @@
+Configs: {
+	ZenithFocusConfig: {
+		DisplayName: Zenith Focus 설정
+
+		Enabled: {
+			Label: Zenith Focus 사용
+			Tooltip:
+				'''
+				전체 스위치. 끄면 모든 패치가 원래 게임 코드를 실행함.
+				모드 로드 시 켜져 있던 패치는 언제든 껐다 켤 수 있음.
+				'''
+		}
+
+		NullProbeEnabled: {
+			Label: 빈 패치 (테스트용)
+			Tooltip:
+				'''
+				게임 동작을 바꾸지 않고, 빨라지는 것도 없음. 보호 장치를 시험하고 훅의 비용을 보여 주기만 함.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		HitFilterEnabled: {
+			Label: 적중 필터
+			Tooltip:
+				'''
+				투사체가 NPC에 닿았는지 먼저 확인하고, 닿았을 때만 다른 모드에 "적중할 수 있나?"를 물음. 싱글플레이 전용.
+				이 질문 안에서 다른 작업까지 하는 모드는 로드할 때 찾아서 건드리지 않지만, 놓치는 모드가 있을 수 있음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		HitJumpEnabled: {
+			Label: 적중 필터: 다음 NPC로 바로 이동
+			Tooltip:
+				'''
+				투사체가 닿지 않는 NPC를 하나씩 확인하지 않고 구간째 건너뜀. 적중 필터가 작동 중일 때만 효과 있음. 싱글플레이 전용.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		SectionSpreadEnabled: {
+			Label: 지형 프레이밍 나눠서 처리
+			Tooltip:
+				'''
+				새로운 지역이 화면에 들어오면 게임이 지형 한 구역의 모양을 한꺼번에 계산해서 순간 끊김이 생김. 이 작업을 미리 조금씩 나눠서 처리함. 싱글플레이 전용.
+				너무 빨리 이동해서 제때 끝내지 못하면 끊김은 그대로 생김.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		IdleOutlineEnabled: {
+			Label: 보이지 않는 타일 윤곽선 건너뛰기
+			Tooltip:
+				'''
+				Calamity: Hunt of the Old God은 한 보스의 공격 하나 때문에 매 프레임 타일 윤곽선을 준비함. 윤곽선이 보이지 않는 동안에는 이 작업을 생략함. 싱글플레이 전용.
+				해당 모드가 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		ArenaCullEnabled: {
+			Label: 화면 밖 아레나 파티클 건너뛰기
+			Tooltip:
+				'''
+				Supreme Calamitas 아레나의 경계는 파티클 수천 개로 이루어져 있고, 대부분 화면 밖에 있음. 화면에 보이는 것만 처리함. 싱글플레이 전용.
+				Calamity가 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		ShadowScanEnabled: {
+			Label: 그림자 투사체 검색 단축
+			Tooltip:
+				'''
+				Infernum은 프레임마다 두 번씩, 모든 모드가 각 투사체에 붙인 데이터를 전부 뒤져서 자기 것을 찾음. 이 과정을 줄여 바로 찾아가게 함. 싱글플레이 전용.
+				Infernum이 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		MusicScanEnabled: {
+			Label: 보스 음악 검색 단축
+			Tooltip:
+				'''
+				Calamity의 보스 음악은 매 틱 저마다 모든 NPC를 자기 보스와 비교하고, NPC마다 그 보스가 무엇인지 다시 물음. 이 질문을 한 번만 하게 함. 싱글플레이 전용.
+				Calamity가 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		LumenylScanEnabled: {
+			Label: Lumenyl 수정 검색 단축
+			Tooltip:
+				'''
+				Infernum은 매 틱 플레이어 주변 타일 32,000개에서 Lumenyl 수정을 찾는데, 이 수정은 심연(Abyss)에서만 자람. 수정이 하나라도 있는지부터 타일 여러 개씩 묶어서 확인함. 싱글플레이 전용.
+				Infernum이 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		GoozmaCheckEnabled: {
+			Label: Goozma와 Astrageldon 검색 건너뛰기
+			Tooltip:
+				'''
+				Calamity: Hunt of the Old God은 매 틱 적마다 두 보스를 찾아본 다음에야 그 적이 둘 중 하나인지 확인함. 이 확인을 먼저 함. 싱글플레이 전용.
+				해당 모드와 Catalyst가 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		OldDukeCheckEnabled: {
+			Label: 적마다 Infernum에 묻는 과정 건너뛰기
+			Tooltip:
+				'''
+				NoxusBoss는 매 틱 적마다 Infernum이 켜져 있는지 물어본 다음에야 그 적이 Old Duke인지 확인함. 이 확인을 먼저 함. 싱글플레이 전용.
+				NoxusBoss와 Infernum이 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		BossNumbersEnabled: {
+			Label: 보스 번호는 한 번만 조회
+			Tooltip:
+				'''
+				Calamity는 매 틱 적마다 보스 약 55종의 번호를 조회함. 게임 중에는 바뀌지 않는 값이므로 한 번만 조회함. 싱글플레이 전용.
+				Calamity가 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		MapIconsEnabled: {
+			Label: Devourer of Gods 지도 아이콘은 한 번만 조회
+			Tooltip:
+				'''
+				Infernum은 매 프레임 Devourer of Gods의 몸 마디마다 지도 아이콘 5개를 조회함. 게임 중에는 바뀌지 않는 값이므로 한 번만 조회함. 싱글플레이 전용.
+				Infernum이 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		DashCooldownsEnabled: {
+			Label: 대시 쿨다운은 있을 때만 처리
+			Tooltip:
+				'''
+				Infernum은 매 틱 적마다 쿨다운 256개를 하나씩 확인하는데, 거의 항상 비어 있음. 먼저 전체를 한 번에 확인함. Devourer of Gods를 모든 버프에 면역으로 만드는 처리도 한 번에 끝냄. 싱글플레이 전용.
+				Infernum이 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		ColosseumCheckEnabled: {
+			Label: Lost Colosseum 음악은 Lost Colosseum 안에서만 확인
+			Tooltip:
+				'''
+				UnCalamityModMusic에는 Lost Colosseum 음악이 있음. 매 틱 보스를 새로 만들어 몇 번 잡았는지 조회한 다음에야 플레이어가 그곳에 있는지 확인함. 이 확인을 먼저 함. 싱글플레이 전용.
+				UnCalamityModMusic이 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		EntropyShotsEnabled: {
+			Label: 보호막에 맞을 수 없는 투사체는 보호막 검색 생략
+			Tooltip:
+				'''
+				CalamityEntropy는 투사체마다 플레이어 슬롯 255개를 훑으며 보호막에 맞는지 확인함. 플레이어에게 피해를 줄 수 없는 투사체는 건너뛰고, 나머지는 마지막 플레이어까지만 확인함. 싱글플레이 전용.
+				CalamityEntropy가 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		SegmentSpritesEnabled: {
+			Label: Devourer of Gods의 투명한 형태 그리지 않기
+			Tooltip:
+				'''
+				Infernum의 Devourer of Gods 2페이즈에서는 몸 마디마다 스프라이트를 6개씩 그리는데, 두 형태 중 하나는 보통 완전히 투명함. 투명한 쪽은 그리지 않고, 이미지를 매번 이름으로 찾지도 않음. 보이는 모습은 같음. 싱글플레이 전용.
+				Infernum이 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		ClearRainEnabled: {
+			Label: 투명한 핵 비 그리지 않기
+			Tooltip:
+				'''
+				Calamity는 Old Duke의 핵 비를 모든 월드에서 매 프레임 그리지만, 보통은 완전히 투명함. 눈에 보일 때만 그림. 보이는 모습은 같음. 싱글플레이 전용.
+				Calamity가 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		NoBuffsEnabled: {
+			Label: 버프가 없는 적에게는 묻지 않기
+			Tooltip:
+				'''
+				CalamityEntropy와 CalamityOverhaul은 매 틱 모든 적에게 자기 모드의 디버프가 있는지 묻고, CalamityEntropy는 그때마다 목록을 새로 만듦. 적에게 걸린 버프가 있는지 먼저 보고, 하나도 없으면 질문을 건너뜀. 결과는 같음. 싱글플레이 전용.
+				이 두 모드가 모두 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		FightFirstEnabled: {
+			Label: 전투 우선 모드 (결과가 달라짐)
+			Tooltip:
+				'''
+				[결과가 달라짐] 보스전 중에는 미뤄도 되는 작업을 뒤로 미뤄 전투에 시간을 더 줌. 싱글플레이 전용.
+				식물, 잔디, 오염 등이 자라거나 퍼지지 않고, 전투가 끝나면 최대 2배 속도로 따라잡음. 최대 1시간분까지만 기억하고, 남은 분량은 월드를 나가면 사라짐. 별은 그대로 떨어지고 마을 NPC도 그대로 이사 옴.
+				음악과 퀘스트(CalamityOverhaul)는 6틱에 한 번만 확인하므로 반응이 최대 0.1초 늦어짐.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		FightFirstCrowdsEnabled: {
+			Label: 전투 우선 모드: 적이 많을 때도 적용
+			Tooltip:
+				'''
+				보스가 없어도 적이 100마리 이상이면 전투 우선 모드가 시작되고, 80마리 미만이 되면 끝남. 끄면 보스만 기준이 됨.
+				전투 우선 모드가 꺼져 있으면 아무 효과 없음.
+				'''
+		}
+
+		HiddenPlayerEnabled: {
+			Label: NoxusBoss의 숨겨진 플레이어 그리기 건너뛰기 (겉모습이 조금 다름)
+			Tooltip:
+				'''
+				[겉모습이 조금 다름] NoxusBoss는 드물게만 나오는 효과를 위해 매 프레임 모든 플레이어를 한 번 더 그림. 그런 효과가 없는 동안에는 이 그리기를 생략함.
+				그러면 플레이어를 그릴 때 생기는 디버프 먼지 효과가 프레임당 두 번이 아니라 한 번 나오고, 일부 시각 효과 타이머가 정상 속도로 흐름. NoxusBoss에 이 추가 그리기가 없을 때와 같음. 싱글플레이 전용.
+				NoxusBoss가 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		HiddenPlayerHuntEnabled: {
+			Label: Hunt of the Old God의 숨겨진 플레이어 그리기 건너뛰기 (겉모습이 조금 다름)
+			Tooltip:
+				'''
+				[겉모습이 조금 다름] 바로 위 설정과 같은 방식임. Calamity: Hunt of the Old God은 거의 항상 보이지 않는 윤곽선을 위해 매 프레임 모든 플레이어를 한 번 더 그림. 아무도 볼 수 없는 동안에는 이 그리기를 생략함. 싱글플레이 전용.
+				해당 모드가 없으면 아무 효과 없음.
+				모드 로드 시 꺼져 있었다면 켤 때 모드 리로드 필요.
+				'''
+		}
+
+		SafeMode: {
+			Label: 안전 모드
+			Tooltip: 훅을 전혀 설치하지 않음. Zenith Focus가 문제의 원인인지 확인할 때 사용.
+		}
+
+		AllowUnverifiedVersions: {
+			Label: 검증되지 않은 버전 허용
+			Tooltip: 게임 코드가 테스트한 버전과 다르면 패치를 설치하지 않음. 그래도 시도하려면 켜기. 위험은 본인이 감수해야 함.
+		}
+	}
+}
+
+Status: {
+	Description: 모든 Zenith Focus 패치의 상태 표시
+	Title: Zenith Focus {0}
+	Line: "{0}: {1}"
+	LineWithReason: "{0}: {1} ({2})"
+	HitFilterCounts: "hit-filter 합계: 질문 {0}, 건너뜀 {1}, 투사체 처리 포기 {2}; 건너뛰기 {3}건과 사각형 {4}쌍 검증, 불일치 {5}"
+	HitJumpCounts: "hit-jump 합계: 점프 {0}회로 NPC {1}개 건너뜀; 점프 안의 질문 {2}개 검증, 불일치 {3}"
+	HitFilterLeftTypes: "{0}: 모드의 충돌 검사에서 예외가 발생해 게임에 맡긴 투사체 종류: {1}"
+	Verifying: "{0}: 검증 모드가 켜져 있음. 비교만 하고 아무것도 건너뛰지 않음."
+	SectionSpreadCounts: "이 월드의 section-spread: 구역 {0}개 미리 완료, {1}개는 게임에 맡김; 총 {2} ms, 한 틱 최대 {3} ms"
+	IdleOutlineCounts: "idle-outline 합계: {0}프레임 생략, {1}프레임 실행"
+	ArenaCullCounts: "arena-cull 합계: 파티클 {0}개 생략, {1}개 그림"
+	ShadowScanCounts: "shadow-scan 합계: 짧은 검색 {0}회, 전체 검색 {1}회; 검증 {2}, 불일치 {3}"
+	MusicScanCounts: "music-scan 합계: NPC 슬롯 {0}개 건너뜀, 전체 검색 {1}회; NPC {2}개 검증, 불일치 {3}"
+	LumenylScanCounts: "lumenyl-scan 합계: 수정이 없는 검색 {0}회 생략, {1}회 실행"
+	TypeFirstCounts: "{0} 합계: 질문 {1}개 생략, {2}개 실행; 검증 {3}, 불일치 {4}"
+	LookupOnceCounts: "{0} 합계: {1}회 호출, 매번 조회 {2}개 생략; 검증 {3}, 불일치 {4}"
+	DashCooldownsCounts: "dash-cooldowns 합계: 쿨다운 없는 적 {0}, 있는 적 {1}, 한 번에 면역 처리 {2}; 검증 {3}, 불일치 {4}"
+	ColosseumCheckCounts: "colosseum-check 합계: 건너뜀 {0}, Colosseum 안 {1}, 0번 적에게 체력 바가 있어 평소대로 실행 {2}; 검증 {3}, 불일치 {4}"
+	EntropyShotsCounts: "entropy-shots 합계: 무해 {0}, 마지막 플레이어까지만 확인 {1}, 전체 확인 {2}; 검증 {3}, 불일치 {4}"
+	SegmentSpritesCounts: "segment-sprites 합계: 스프라이트 {0}개 생략, {1}개 그림, 특수한 그리기 상태라서 전부 그린 마디 {2}개"
+	ClearRainCounts: "clear-rain 합계: 비 장막 {0}회 생략, 빗방울 {1}회 생략, {2}회 그림"
+	NoBuffsCounts: "no-buffs 합계: 건너뜀 {0}, 질문 {1}; 검증 {2}, 불일치 {3}"
+	FightFirstNow: "fight-first 현재: {0}. 아직 따라잡을 성장: 게임 {1}초, Calamity {2}초"
+	FightFirstNone: 작동 안 함
+	FightFirstBoss: 작동 중, 보스가 있음
+	FightFirstCrowd: 작동 중, 적이 많음
+	FightFirstCounts: "fight-first 합계 (결과가 달라짐): 성장 {0}회 미룸; 생략한 확인: 음악 {1}, 퀘스트 {2}"
+	HiddenPlayerCounts: "hidden-player 합계 (겉모습이 조금 다름): 그리기 {0}회 생략, {1}회 실행"
+	HiddenPlayerHuntCounts: "hidden-player-hunt 합계 (겉모습이 조금 다름): 그리기 {0}회 생략, {1}회 실행"
+	BlockedByNoxusBoss: "{0}: 아무 효과 없음. 이 버전의 NoxusBoss는 타일을 언제 비활성화하는지 알려 주지 않음."
+	CannotVerify: "{0} 검증 불가: 검증 모드가 없거나, 작동 중이 아니거나, 지금은 훅을 옮길 수 없음."
+	HooksStay: "{0}: 훅을 건 메서드를 다른 스레드도 호출함. 모드를 리로드할 때까지 훅은 그대로 남고, 켜거나 꺼도 스위치만 바뀜."
+	ExcludedAiStyles: "다른 모드가 제외를 요청한 AI 스타일: {0} (이 버전에는 이를 사용하는 기능이 없음)"
+}
+
+States: {
+	NotInstalled: 설치 안 됨, 원래 게임 코드 실행
+	Standby: 작동 안 함, 원래 게임 코드 실행
+	Active: 작동 중
+	AutoDisabled: 이번 세션 동안 꺼짐, 원래 게임 코드 실행
+	Removed: 이번 세션 동안 꺼지고 훅도 제거됨, 원래 게임 코드 실행
+}
+
+Reasons: {
+	TurnedOff: 설정에서 꺼짐
+	StillLoading: 모드 로딩 중
+	Multiplayer: 멀티플레이에서는 사용 안 함
+	SafeMode: 안전 모드
+	TargetMissing: "일치하는 게임 메서드 없음: {0}"
+	UnknownFingerprint: "게임 코드가 테스트한 버전과 다름: {0}"
+	EditSiteNotUnique: "수정할 위치가 정확히 한 곳이 아님: {0}"
+	ConflictingMod: 다음 모드와 충돌: {0}
+	DisabledByMod: "다른 모드가 요청함: {0}"
+	ForeignIlEdit: "다른 모드가 같은 메서드를 수정함: {0}"
+	ForeignDetour: "다른 모드가 같은 메서드에 훅을 걺: {0}"
+	ForeignSideEffect: "건너뛰게 될 다른 모드의 훅이 응답 외의 일도 함: {0}"
+	CheckFailed: "확인 또는 설치 실패: {0}"
+	PatchException: "실행 중 예외 발생: {0}"
+	HookLost: "외부에서 훅이 제거됨: {0}"
+	UncheckedModVersion: "{0}의 이 버전은 아직 Zenith Focus에서 확인되지 않음"
+}

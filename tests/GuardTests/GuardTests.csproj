@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <!-- The fake targets must have the same IL shape as the game's release build. -->
+    <Optimize>true</Optimize>
+    <!-- In the game, mods are compiled without a profile. With one, the runtime can put CombinedHooks.CanHitNPCWithProj into our
+         code, and a hook that another mod adds later is no longer called. -->
+    <TieredPGO>false</TieredPGO>
+    <!-- "dotnet run" passes this on, so no local path ends up in a file. -->
+    <RunArguments>"$(TModLoaderDir)"</RunArguments>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\src\ZenithFocus\Guard\*.cs" LinkBase="Guard" />
+    <Compile Include="..\..\src\ZenithFocus\Adapters\V144\*.cs" LinkBase="Adapters" />
+    <Compile Include="..\..\src\ZenithFocus\Sections\*.cs" LinkBase="Sections" />
+    <Compile Include="..\..\src\ZenithFocus\HookMoment.cs" LinkBase="Guard" />
+    <None Include="..\..\src\ZenithFocus\Localization\*.hjson" LinkBase="Localization" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(TModLoaderDir)\Libraries\mono.cecil\*\lib\netstandard2.0\Mono.Cecil.dll" />
+    <Reference Include="$(TModLoaderDir)\Libraries\monomod.*\*\lib\net8.0\*.dll" />
+    <Reference Include="$(TModLoaderDir)\Libraries\hjson\*\lib\*\Hjson.dll" />
+    <!-- Game assemblies are never copied; RealTargetTests loads them from the install folder. -->
+    <Reference Include="$(TModLoaderDir)\tModLoader.dll" Private="false" />
+    <Reference Include="$(TModLoaderDir)\Libraries\FNA\*\FNA.dll" Private="false" />
+    <Reference Include="$(TModLoaderDir)\Libraries\ReLogic\*\ReLogic.dll" Private="false" />
+  </ItemGroup>
+</Project>

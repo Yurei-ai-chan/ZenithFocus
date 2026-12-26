@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="$(TModLoaderDir)\tMLMod.targets" />
+
+  <PropertyGroup>
+    <AssemblyName>ZenithFocusBench</AssemblyName>
+    <RootNamespace>ZenithFocusBench</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Shared\**\*.cs" LinkBase="Shared" />
+  </ItemGroup>
+
+</Project>

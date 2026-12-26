@@ -1,0 +1,8 @@
+displayName = Zenith Focus Bench
+author = Yurei
+version = 0.1.0
+side = Client
+includeSource = false
+hideCode = false
+hideResources = false
+buildIgnore = *.csproj, *.csproj.user, *.sln, bin\*, obj\*, .vs\*, .vscode\*, .idea\*, Properties\*, *.md

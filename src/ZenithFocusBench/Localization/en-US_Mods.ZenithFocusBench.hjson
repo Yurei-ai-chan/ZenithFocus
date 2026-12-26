@@ -1,0 +1,42 @@
+Configs: {
+	BenchConfig: {
+		DisplayName: Zenith Focus Bench
+
+		DetailedSampling: {
+			Label: Detailed sampling
+			Tooltip:
+				'''
+				Also splits the AI cost of projectiles and NPCs into its parts and lists which types cost the most.
+				This has a cost of its own even while not recording, so turn it off again afterwards.
+				Never compare these recordings with normal ones. Needs a mod reload.
+				'''
+		}
+	}
+}
+
+Keybinds.ToggleRecording.DisplayName: Start/stop recording
+
+Messages: {
+	CommandDescription: Records where each frame's time goes
+	Usage: Usage: /stb start [label] [420u], /stb stop, /stb status. 420u: stops after 420 updates
+	Started: Recording started. It stops by itself after 10 minutes.
+	StartedForUpdates: "Recording started. It stops by itself after {0} updates of the world."
+	Stopping: Recording stopped, writing the files.
+	Written: Files written to the tModLoader folder: ZenithFocusBench/{0}
+	WriteFailed: The files could not be written: {0}
+	AlreadyRecording: Already recording.
+	NotRecording: Not recording.
+	StillWriting: Still writing the previous recording. Try again in a moment.
+	NotInWorld: Enter a world first.
+	NothingRecorded: Nothing was recorded, so no files were written.
+	NotInstalled: The measuring points could not be installed, so recording is not possible. The log has the reason.
+	StateIdle: Not recording.
+	StateArmed: About to record.
+	StateRecording: Recording.
+	StateWriting: Writing files.
+	RecordingFor: Recording for {0} seconds, {1} frames so far.
+	HookCount: Measuring points installed: {0} of {1}.
+	DetailOn: Detailed sampling is on. Do not compare these recordings with normal ones.
+	DetailOff: Detailed sampling is off.
+	LastRecording: Last recording: ZenithFocusBench/{0}
+}

@@ -1,0 +1,27 @@
+Zenith Focus makes heavy boss fights smoother. It leaves out work that nobody sees or needs in Terraria, Calamity and its biggest addons. Public beta, single player only.
+
+- 18 features keep the result exactly as it was.
+- 2 look slightly different: Wrath of the Gods and Hunt of the Old God no longer draw every player a second time while that drawing is invisible.
+- 1 changes the result (Fight-first mode): during a boss fight or with 100 enemies or more, plants and biome spread wait and catch up afterwards.
+
+All features are on by default. The mod settings explain each one and can turn it off.
+When the game or a supported mod has changed since it was tested, the affected feature turns itself off and the original code runs.
+
+Chat command: /zenithfocus status
+Problems and ideas: github.com/Yurei-ai-chan/ZenithFocus/issues
+This is a beta, so please back up your worlds and characters.
+
+---
+
+Zenith Focus 让激烈的 Boss 战更流畅。它省掉 Terraria、灾厄和几个大型附属模组里没人看得到或需要的工作。公开测试版，仅在单人模式下生效。
+
+- 18 项功能的结果和原本完全相同。
+- 2 项画面略有不同：Wrath of the Gods 和 Hunt of the Old God 多画的那一次玩家看不见时，就不画了。
+- 1 项会改变结果（战斗优先模式）：打 Boss 时，或有 100 个或更多敌人时，植物生长和群落蔓延先停下来，之后再补回来。
+
+所有功能默认开启。模组设置里有每一项的说明，也可以单独关闭。
+游戏或支持的模组和测试过的版本不同时，受影响的功能会自动关闭，改走原本的代码。
+
+聊天指令：/zenithfocus status
+问题和建议：github.com/Yurei-ai-chan/ZenithFocus/issues
+这是测试版，请备份你的世界和角色。
